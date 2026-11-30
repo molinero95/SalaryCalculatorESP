@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-23T19:23:12.917Z",
+  "checkedAt": "2026-11-30T20:25:25.105Z",
   "alerts": [
     {
       "kind": "unavailable",
@@ -487,18 +487,18 @@
       "target": "pp2024",
       "url": "https://www.pp.es/actualidad/articulos/pp-proponebonificaciones-fiscales-jovenes-primeros-cuatro-anos-su-vida-laboral/",
       "groups": [],
-      "signature": "[\"https://www.pp.es/actualidad/articulos/pp-proponebonificaciones-fiscales-jovenes-primeros-cuatro-anos-su-vida-laboral/\",\"44d58e127c0dea1a01ef551d4285682c85f1e8fd3e5d9a5f6eaa56754b178e93\",\"sha256:cf-email-v1\"]",
+      "signature": "[\"https://www.pp.es/actualidad/articulos/pp-proponebonificaciones-fiscales-jovenes-primeros-cuatro-anos-su-vida-laboral/\",\"bdbb2c569ff8ff376dc336db3f2528f41a45df8c07fd01faf5cbfb8882fed73c\",\"sha256:cf-email-v1\"]",
       "evidence": {
-        "sha256": "44d58e127c0dea1a01ef551d4285682c85f1e8fd3e5d9a5f6eaa56754b178e93",
+        "sha256": "bdbb2c569ff8ff376dc336db3f2528f41a45df8c07fd01faf5cbfb8882fed73c",
         "previousSha256": "70e0d5b5a405296184f1c650396a4e6d3903093edb6d59fc4ef6d90c65636a61",
         "url": "https://www.pp.es/actualidad/articulos/pp-proponebonificaciones-fiscales-jovenes-primeros-cuatro-anos-su-vida-laboral/",
         "fingerprintMethod": "sha256:cf-email-v1",
-        "rawSha256": "5f7c82709beb17059a6805ffbc35ec0d42930adbc41401a4b4f3d91cf16708df"
+        "rawSha256": "30805ab51583d86d4b89308bc510a355220ce2878cc7a75d956b198b2455420b"
       },
       "scope": "sources",
       "id": "changed:pp2024",
       "firstSeen": "2026-10-19T14:49:55.539Z",
-      "occurrences": 8,
+      "occurrences": 9,
       "status": "pending",
       "history": [
         {
@@ -578,10 +578,21 @@
             "fingerprintMethod": "sha256:cf-email-v1",
             "rawSha256": "9233aa730cda9075802be3ed6bfd6feeb83c4db3850b0716bbd9f48dc2a38f93"
           }
+        },
+        {
+          "at": "2026-11-30T20:25:22.182Z",
+          "action": "reopened",
+          "evidence": {
+            "sha256": "bdbb2c569ff8ff376dc336db3f2528f41a45df8c07fd01faf5cbfb8882fed73c",
+            "previousSha256": "70e0d5b5a405296184f1c650396a4e6d3903093edb6d59fc4ef6d90c65636a61",
+            "url": "https://www.pp.es/actualidad/articulos/pp-proponebonificaciones-fiscales-jovenes-primeros-cuatro-anos-su-vida-laboral/",
+            "fingerprintMethod": "sha256:cf-email-v1",
+            "rawSha256": "30805ab51583d86d4b89308bc510a355220ce2878cc7a75d956b198b2455420b"
+          }
         }
       ],
       "active": true,
-      "lastSeen": "2026-11-23T19:23:09.675Z"
+      "lastSeen": "2026-11-30T20:25:22.182Z"
     },
     {
       "kind": "unavailable",
@@ -598,7 +609,7 @@
       "scope": "sources",
       "id": "unavailable:fiscal:bizkaia",
       "firstSeen": "2026-10-19T14:49:55.539Z",
-      "occurrences": 3,
+      "occurrences": 4,
       "status": "pending",
       "history": [
         {
@@ -626,7 +637,7 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-11-23T19:23:09.675Z"
+      "lastSeen": "2026-11-30T20:25:22.182Z"
     },
     {
       "kind": "changed",
@@ -642,7 +653,7 @@
       "scope": "sources",
       "id": "changed:ciudadanos2023families",
       "firstSeen": "2026-10-26T14:26:42.941Z",
-      "occurrences": 7,
+      "occurrences": 8,
       "status": "pending",
       "history": [
         {
@@ -681,7 +692,7 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-11-23T19:23:09.675Z"
+      "lastSeen": "2026-11-30T20:25:22.182Z"
     },
     {
       "kind": "changed",
@@ -925,16 +936,16 @@
         "withholding",
         "flexible"
       ],
-      "signature": "[\"https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2007-6820/metadatos\",\"8fa74d9d39de08b893efb384ca36a9c6c0ac5bd3fcc0a00ae18b9d7853f6b8b0\"]",
+      "signature": "[\"https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2007-6820/metadatos\",\"5aa96a57952a4557441fb30ead7caf4ba9b4a236942c4d140dafa299f38676d2\"]",
       "evidence": {
-        "sha256": "8fa74d9d39de08b893efb384ca36a9c6c0ac5bd3fcc0a00ae18b9d7853f6b8b0",
+        "sha256": "5aa96a57952a4557441fb30ead7caf4ba9b4a236942c4d140dafa299f38676d2",
         "previousSha256": "8a52ca8ee8e3b36744619b3eff05463377608e262fbe5d74c38d2a5c0240cb5c",
         "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2007-6820/metadatos"
       },
       "scope": "sources",
       "id": "changed:fiscal:rirpf",
       "firstSeen": "2026-11-09T17:42:17.721Z",
-      "occurrences": 5,
+      "occurrences": 6,
       "status": "pending",
       "history": [
         {
@@ -954,10 +965,19 @@
             "previousSha256": "8a52ca8ee8e3b36744619b3eff05463377608e262fbe5d74c38d2a5c0240cb5c",
             "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2007-6820/metadatos"
           }
+        },
+        {
+          "at": "2026-11-30T20:25:22.182Z",
+          "action": "reopened",
+          "evidence": {
+            "sha256": "5aa96a57952a4557441fb30ead7caf4ba9b4a236942c4d140dafa299f38676d2",
+            "previousSha256": "8a52ca8ee8e3b36744619b3eff05463377608e262fbe5d74c38d2a5c0240cb5c",
+            "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2007-6820/metadatos"
+          }
         }
       ],
       "active": true,
-      "lastSeen": "2026-11-23T19:23:09.675Z"
+      "lastSeen": "2026-11-30T20:25:22.182Z"
     },
     {
       "kind": "unavailable",
@@ -987,7 +1007,7 @@
       "scope": "sources",
       "id": "unavailable:fiscal:regionalmeasures2026",
       "firstSeen": "2026-11-09T17:42:17.721Z",
-      "occurrences": 5,
+      "occurrences": 6,
       "status": "pending",
       "history": [
         {
@@ -1000,7 +1020,7 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-11-23T19:23:09.675Z"
+      "lastSeen": "2026-11-30T20:25:22.182Z"
     },
     {
       "kind": "publication",
@@ -1152,7 +1172,7 @@
           "reviewId": "2026-11-10:publication:BOE-A-2026-23387"
         }
       ],
-      "active": true,
+      "active": false,
       "lastSeen": "2026-11-23T19:23:12.917Z"
     },
     {
@@ -1203,7 +1223,7 @@
           "reviewId": "2026-11-10:publication:BOE-A-2026-23390"
         }
       ],
-      "active": true,
+      "active": false,
       "lastSeen": "2026-11-23T19:23:12.917Z"
     },
     {
@@ -1219,16 +1239,16 @@
         "flexible",
         "pension"
       ],
-      "signature": "[\"https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2006-20764/metadatos\",\"0c3b56cc8b3bf74d55f8b126844a451cb00accd1a75ae68f609e889619071060\"]",
+      "signature": "[\"https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2006-20764/metadatos\",\"a1c0c0eb53b6660259413430826296d2940651a65762b31c58b980dcf6f7b61d\"]",
       "evidence": {
-        "sha256": "0c3b56cc8b3bf74d55f8b126844a451cb00accd1a75ae68f609e889619071060",
+        "sha256": "a1c0c0eb53b6660259413430826296d2940651a65762b31c58b980dcf6f7b61d",
         "previousSha256": "08098c9d7b744b43009f2a8618a02278e39ccf073ec2f3b07d51d2c7020556e5",
         "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2006-20764/metadatos"
       },
       "scope": "sources",
       "id": "changed:fiscal:lirpf",
       "firstSeen": "2026-11-16T17:13:23.344Z",
-      "occurrences": 3,
+      "occurrences": 4,
       "status": "pending",
       "history": [
         {
@@ -1248,10 +1268,19 @@
             "previousSha256": "08098c9d7b744b43009f2a8618a02278e39ccf073ec2f3b07d51d2c7020556e5",
             "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2006-20764/metadatos"
           }
+        },
+        {
+          "at": "2026-11-30T20:25:22.182Z",
+          "action": "reopened",
+          "evidence": {
+            "sha256": "a1c0c0eb53b6660259413430826296d2940651a65762b31c58b980dcf6f7b61d",
+            "previousSha256": "08098c9d7b744b43009f2a8618a02278e39ccf073ec2f3b07d51d2c7020556e5",
+            "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2006-20764/metadatos"
+          }
         }
       ],
       "active": true,
-      "lastSeen": "2026-11-23T19:23:09.675Z"
+      "lastSeen": "2026-11-30T20:25:22.182Z"
     },
     {
       "kind": "changed",
@@ -1340,7 +1369,7 @@
           "reviewId": "2026-11-17:publication:BOE-A-2026-23662"
         }
       ],
-      "active": true,
+      "active": false,
       "lastSeen": "2026-11-23T19:23:12.917Z"
     },
     {
@@ -1391,7 +1420,7 @@
           "reviewId": "2026-11-17:publication:BOE-A-2026-23754"
         }
       ],
-      "active": true,
+      "active": false,
       "lastSeen": "2026-11-23T19:23:12.917Z"
     },
     {
@@ -1442,7 +1471,7 @@
           "reviewId": "2026-11-17:publication:BOE-A-2026-23755"
         }
       ],
-      "active": true,
+      "active": false,
       "lastSeen": "2026-11-23T19:23:12.917Z"
     },
     {
@@ -1466,7 +1495,7 @@
       "scope": "boe-discovery",
       "id": "publication:BOE-A-2026-24007",
       "firstSeen": "2026-11-20T19:45:35.968Z",
-      "occurrences": 2,
+      "occurrences": 3,
       "status": "pending",
       "history": [
         {
@@ -1487,7 +1516,7 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-11-23T19:23:12.917Z"
+      "lastSeen": "2026-11-30T20:25:25.105Z"
     },
     {
       "kind": "publication",
@@ -1510,7 +1539,7 @@
       "scope": "boe-discovery",
       "id": "publication:BOE-A-2026-24010",
       "firstSeen": "2026-11-20T19:45:35.968Z",
-      "occurrences": 2,
+      "occurrences": 3,
       "status": "pending",
       "history": [
         {
@@ -1531,7 +1560,7 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-11-23T19:23:12.917Z"
+      "lastSeen": "2026-11-30T20:25:25.105Z"
     },
     {
       "kind": "publication",
@@ -1555,7 +1584,7 @@
       "scope": "boe-discovery",
       "id": "publication:BOE-A-2026-24120",
       "firstSeen": "2026-11-20T19:45:35.968Z",
-      "occurrences": 2,
+      "occurrences": 3,
       "status": "pending",
       "history": [
         {
@@ -1577,7 +1606,97 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-11-23T19:23:12.917Z"
+      "lastSeen": "2026-11-30T20:25:25.105Z"
+    },
+    {
+      "kind": "publication",
+      "target": "BOE-A-2026-24609",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24609",
+      "groups": [],
+      "signature": "d0474c58418bd9e2f6fd7ae3e26ade29689ce78ffa4e4f7eac84d1d509b38b67",
+      "evidence": {
+        "id": "BOE-A-2026-24609",
+        "title": "Cuestión de inconstitucionalidad n.º 6961-2026, en relación con el art. 49.b) de la Ley del Parlamento de Cataluña 2/2021, de 29 de diciembre, de medidas fiscales, financieras, administrativas y del sector público.",
+        "publishedAt": "2026-11-24",
+        "publisher": "Agencia Estatal Boletín Oficial del Estado",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24609",
+        "reasons": [
+          "broad-fiscal-review"
+        ],
+        "groups": [],
+        "signature": "d0474c58418bd9e2f6fd7ae3e26ade29689ce78ffa4e4f7eac84d1d509b38b67"
+      },
+      "scope": "boe-discovery",
+      "id": "publication:BOE-A-2026-24609",
+      "firstSeen": "2026-11-30T20:25:25.105Z",
+      "occurrences": 1,
+      "status": "pending",
+      "history": [
+        {
+          "at": "2026-11-30T20:25:25.105Z",
+          "action": "detected",
+          "evidence": {
+            "id": "BOE-A-2026-24609",
+            "title": "Cuestión de inconstitucionalidad n.º 6961-2026, en relación con el art. 49.b) de la Ley del Parlamento de Cataluña 2/2021, de 29 de diciembre, de medidas fiscales, financieras, administrativas y del sector público.",
+            "publishedAt": "2026-11-24",
+            "publisher": "Agencia Estatal Boletín Oficial del Estado",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24609",
+            "reasons": [
+              "broad-fiscal-review"
+            ],
+            "groups": [],
+            "signature": "d0474c58418bd9e2f6fd7ae3e26ade29689ce78ffa4e4f7eac84d1d509b38b67"
+          }
+        }
+      ],
+      "active": true,
+      "lastSeen": "2026-11-30T20:25:25.105Z"
+    },
+    {
+      "kind": "publication",
+      "target": "BOE-A-2026-25021",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25021",
+      "groups": [],
+      "signature": "50669c0c1e28e6b1be611672de0ce6b903d4f036a2e7a1497a1e48085bc16491",
+      "evidence": {
+        "id": "BOE-A-2026-25021",
+        "title": "Resolución de 26 de noviembre de 2026, del Congreso de los Diputados, la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 38/2026, de 17 de noviembre, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial y medidas fiscales urgentes para evitar la tributación del salario mínimo interprofesional de 2027 en el Impuesto sobre la Renta de las Personas Físicas.",
+        "publishedAt": "2026-11-28",
+        "publisher": "Agencia Estatal Boletín Oficial del Estado",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25021",
+        "reasons": [
+          "income-tax",
+          "broad-fiscal-review"
+        ],
+        "groups": [],
+        "signature": "50669c0c1e28e6b1be611672de0ce6b903d4f036a2e7a1497a1e48085bc16491"
+      },
+      "scope": "boe-discovery",
+      "id": "publication:BOE-A-2026-25021",
+      "firstSeen": "2026-11-30T20:25:25.105Z",
+      "occurrences": 1,
+      "status": "pending",
+      "history": [
+        {
+          "at": "2026-11-30T20:25:25.105Z",
+          "action": "detected",
+          "evidence": {
+            "id": "BOE-A-2026-25021",
+            "title": "Resolución de 26 de noviembre de 2026, del Congreso de los Diputados, la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 38/2026, de 17 de noviembre, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial y medidas fiscales urgentes para evitar la tributación del salario mínimo interprofesional de 2027 en el Impuesto sobre la Renta de las Personas Físicas.",
+            "publishedAt": "2026-11-28",
+            "publisher": "Agencia Estatal Boletín Oficial del Estado",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25021",
+            "reasons": [
+              "income-tax",
+              "broad-fiscal-review"
+            ],
+            "groups": [],
+            "signature": "50669c0c1e28e6b1be611672de0ce6b903d4f036a2e7a1497a1e48085bc16491"
+          }
+        }
+      ],
+      "active": true,
+      "lastSeen": "2026-11-30T20:25:25.105Z"
     }
   ]
 }
