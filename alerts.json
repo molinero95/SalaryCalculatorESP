@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-30T20:25:25.105Z",
+  "checkedAt": "2026-12-05T15:36:31.307Z",
   "alerts": [
     {
       "kind": "unavailable",
@@ -493,13 +493,13 @@
         "previousSha256": "70e0d5b5a405296184f1c650396a4e6d3903093edb6d59fc4ef6d90c65636a61",
         "url": "https://www.pp.es/actualidad/articulos/pp-proponebonificaciones-fiscales-jovenes-primeros-cuatro-anos-su-vida-laboral/",
         "fingerprintMethod": "sha256:cf-email-v1",
-        "rawSha256": "30805ab51583d86d4b89308bc510a355220ce2878cc7a75d956b198b2455420b"
+        "rawSha256": "53ae359080acf5eae7c70ccaa1d28fc7e8319e7c5231f4e5df33671838dd6753"
       },
       "scope": "sources",
       "id": "changed:pp2024",
       "firstSeen": "2026-10-19T14:49:55.539Z",
-      "occurrences": 9,
-      "status": "pending",
+      "occurrences": 10,
+      "status": "reviewed",
       "history": [
         {
           "at": "2026-10-19T14:49:55.539Z",
@@ -589,10 +589,17 @@
             "fingerprintMethod": "sha256:cf-email-v1",
             "rawSha256": "30805ab51583d86d4b89308bc510a355220ce2878cc7a75d956b198b2455420b"
           }
+        },
+        {
+          "at": "2026-12-05T15:36:28.145Z",
+          "action": "reviewed",
+          "actor": "molinero95",
+          "evidence": "Fresh original HTML on 1 December: normalized sha256:cf-email-v1 matches this exact signature. Read the 28 May 2024 announcement; still historical/unmodelled, with no complete executable mechanism. Not a 2026 electoral programme or enacted rule. See docs/source-reviews/2026-12-01.md.",
+          "reviewId": "2026-12-01:changed:pp2024"
         }
       ],
       "active": true,
-      "lastSeen": "2026-11-30T20:25:22.182Z"
+      "lastSeen": "2026-12-05T15:36:28.145Z"
     },
     {
       "kind": "unavailable",
@@ -609,7 +616,7 @@
       "scope": "sources",
       "id": "unavailable:fiscal:bizkaia",
       "firstSeen": "2026-10-19T14:49:55.539Z",
-      "occurrences": 4,
+      "occurrences": 5,
       "status": "pending",
       "history": [
         {
@@ -637,7 +644,7 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-11-30T20:25:22.182Z"
+      "lastSeen": "2026-12-05T15:36:28.145Z"
     },
     {
       "kind": "changed",
@@ -653,8 +660,8 @@
       "scope": "sources",
       "id": "changed:ciudadanos2023families",
       "firstSeen": "2026-10-26T14:26:42.941Z",
-      "occurrences": 8,
-      "status": "pending",
+      "occurrences": 9,
+      "status": "reviewed",
       "history": [
         {
           "at": "2026-10-26T14:26:42.941Z",
@@ -689,10 +696,17 @@
             "previousSha256": "ffbdf388c840bbda80370067f44939e8c4500507506258676b7d38f16233a50b",
             "url": "https://www.ciudadanos-cs.org/prensa/ciudadanos-propone-el-plan-mas-ambicioso-de-fomento-de-la-natalidad-con-ayudas-directas-y-deducciones-fiscales-por-el-segundo-hijo/13363"
           }
+        },
+        {
+          "at": "2026-12-05T15:36:28.145Z",
+          "action": "reviewed",
+          "actor": "molinero95",
+          "evidence": "Read the original 4 May 2023 family announcement again on 21 November 2026. Fresh 51379-byte HTML SHA-256 4fe878af8d75853e4673ce0a6f5e23d4231733fa9bda3209546324e4341db3bd matches this exact alert. The ten-point second-child proposal still lacks a defined base/quota mechanism, limits and complete eligibility; it stays historical and unmodelled. Do not infer a new programme or enacted law. Accept only these reviewed bytes without asserting the cause of unretained earlier changes. See docs/source-reviews/2026-11-21.md.",
+          "reviewId": "2026-11-21:changed:ciudadanos2023families"
         }
       ],
       "active": true,
-      "lastSeen": "2026-11-30T20:25:22.182Z"
+      "lastSeen": "2026-12-05T15:36:28.145Z"
     },
     {
       "kind": "changed",
@@ -945,8 +959,8 @@
       "scope": "sources",
       "id": "changed:fiscal:rirpf",
       "firstSeen": "2026-11-09T17:42:17.721Z",
-      "occurrences": 6,
-      "status": "pending",
+      "occurrences": 7,
+      "status": "reviewed",
       "history": [
         {
           "at": "2026-11-09T17:42:17.721Z",
@@ -974,10 +988,17 @@
             "previousSha256": "8a52ca8ee8e3b36744619b3eff05463377608e262fbe5d74c38d2a5c0240cb5c",
             "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2007-6820/metadatos"
           }
+        },
+        {
+          "at": "2026-12-05T15:36:28.145Z",
+          "action": "reviewed",
+          "actor": "molinero95",
+          "evidence": "Fresh official metadata matches this signature, updated 20261125T122145Z. Read RDL 43/2026 art.2.4-6 and transitional provision (BOE-A-2026-24701), with consolidated RIRPF arts.33,109,110 and DT22: business estimation options/instalments, principally effective 2027, outside this employee calculator. No supported payroll parameter change. Keep publication:BOE-A-2026-24120 pending for the separate 2027 employee rules. See docs/source-reviews/2026-12-01.md.",
+          "reviewId": "2026-12-01:changed:fiscal:rirpf"
         }
       ],
       "active": true,
-      "lastSeen": "2026-11-30T20:25:22.182Z"
+      "lastSeen": "2026-12-05T15:36:28.145Z"
     },
     {
       "kind": "unavailable",
@@ -1007,7 +1028,7 @@
       "scope": "sources",
       "id": "unavailable:fiscal:regionalmeasures2026",
       "firstSeen": "2026-11-09T17:42:17.721Z",
-      "occurrences": 6,
+      "occurrences": 7,
       "status": "pending",
       "history": [
         {
@@ -1020,7 +1041,7 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-11-30T20:25:22.182Z"
+      "lastSeen": "2026-12-05T15:36:28.145Z"
     },
     {
       "kind": "publication",
@@ -1248,8 +1269,8 @@
       "scope": "sources",
       "id": "changed:fiscal:lirpf",
       "firstSeen": "2026-11-16T17:13:23.344Z",
-      "occurrences": 4,
-      "status": "pending",
+      "occurrences": 5,
+      "status": "reviewed",
       "history": [
         {
           "at": "2026-11-16T17:13:23.344Z",
@@ -1277,10 +1298,17 @@
             "previousSha256": "08098c9d7b744b43009f2a8618a02278e39ccf073ec2f3b07d51d2c7020556e5",
             "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2006-20764/metadatos"
           }
+        },
+        {
+          "at": "2026-12-05T15:36:28.145Z",
+          "action": "reviewed",
+          "actor": "molinero95",
+          "evidence": "Fresh official metadata matches this signature, updated 20261125T115541Z. Read RDL 43/2026 art.2.1-3 (BOE-A-2026-24701) and consolidated LIRPF art.101.11, DA67 and DT32. Changes concern business instalments and simplified/objective business estimation, outside the supported employee model; distinguish 2026 effects from 2027 instalments. The pre-existing 2027 employee-credit implementation case publication:BOE-A-2026-24120 stays pending. See docs/source-reviews/2026-12-01.md.",
+          "reviewId": "2026-12-01:changed:fiscal:lirpf"
         }
       ],
       "active": true,
-      "lastSeen": "2026-11-30T20:25:22.182Z"
+      "lastSeen": "2026-12-05T15:36:28.145Z"
     },
     {
       "kind": "changed",
@@ -1496,7 +1524,7 @@
       "id": "publication:BOE-A-2026-24007",
       "firstSeen": "2026-11-20T19:45:35.968Z",
       "occurrences": 3,
-      "status": "pending",
+      "status": "reviewed",
       "history": [
         {
           "at": "2026-11-20T19:45:35.968Z",
@@ -1513,9 +1541,16 @@
             "groups": [],
             "signature": "df2269069f25221abc15a60f7d6a6774302d17387126424fc5d66ab6189f1991"
           }
+        },
+        {
+          "at": "2026-12-05T15:36:31.307Z",
+          "action": "reviewed",
+          "actor": "molinero95",
+          "evidence": "Read Catalonia Law 11/2026, BOE publication 17 November, originally DOGC 13 July with October errata. Art.37 adds annual credits for thalidomide aid, forest investments/fire prevention and coeliac disease (the latter conditional under DF8.2), plus inheritance/property-transfer/stamp-tax provisions. It does not replace the supported Catalan scale/minima or employee withholding. Those annual credits are outside the model; no housing expansion. Original-law commencement is 14 July subject to specific provisions, not the November BOE republication. See docs/source-reviews/2026-11-21.md.",
+          "reviewId": "2026-11-21:publication:BOE-A-2026-24007"
         }
       ],
-      "active": true,
+      "active": false,
       "lastSeen": "2026-11-30T20:25:25.105Z"
     },
     {
@@ -1540,7 +1575,7 @@
       "id": "publication:BOE-A-2026-24010",
       "firstSeen": "2026-11-20T19:45:35.968Z",
       "occurrences": 3,
-      "status": "pending",
+      "status": "reviewed",
       "history": [
         {
           "at": "2026-11-20T19:45:35.968Z",
@@ -1557,9 +1592,16 @@
             "groups": [],
             "signature": "dae58d0ca69db8a98e7be97cba885872c05c76cc2e7263ca83472c4249d02a3b"
           }
+        },
+        {
+          "at": "2026-12-05T15:36:31.307Z",
+          "action": "reviewed",
+          "actor": "molinero95",
+          "evidence": "Read the complete original correction, BOE 17 November 2026, originally DOE 9 November. In Extremadura DL 4/2026 art.10.2, the cross-reference for the housing building-permit period changes from paragraph 4 to paragraph 5. No supported employee IRPF, contribution or annual scale/minimum parameter changes. This is an urban-planning correction, not calculator housing functionality. See docs/source-reviews/2026-11-21.md.",
+          "reviewId": "2026-11-21:publication:BOE-A-2026-24010"
         }
       ],
-      "active": true,
+      "active": false,
       "lastSeen": "2026-11-30T20:25:25.105Z"
     },
     {
@@ -1605,7 +1647,7 @@
           }
         }
       ],
-      "active": true,
+      "active": false,
       "lastSeen": "2026-11-30T20:25:25.105Z"
     },
     {
@@ -1629,8 +1671,8 @@
       "scope": "boe-discovery",
       "id": "publication:BOE-A-2026-24609",
       "firstSeen": "2026-11-30T20:25:25.105Z",
-      "occurrences": 1,
-      "status": "pending",
+      "occurrences": 2,
+      "status": "reviewed",
       "history": [
         {
           "at": "2026-11-30T20:25:25.105Z",
@@ -1647,10 +1689,17 @@
             "groups": [],
             "signature": "d0474c58418bd9e2f6fd7ae3e26ade29689ce78ffa4e4f7eac84d1d509b38b67"
           }
+        },
+        {
+          "at": "2026-12-05T15:36:31.307Z",
+          "action": "reviewed",
+          "actor": "molinero95",
+          "evidence": "Read the complete original BOE-A-2026-24609 (24 November 2026): admission of constitutional question 6961-2026 concerning Catalonia Law 2/2021 art.49.b), with a procedural appearance period. It neither resolves the question nor changes supported payroll tax/contribution parameters. No calculation update. See docs/source-reviews/2026-12-01.md.",
+          "reviewId": "2026-12-01:publication:BOE-A-2026-24609"
         }
       ],
       "active": true,
-      "lastSeen": "2026-11-30T20:25:25.105Z"
+      "lastSeen": "2026-12-05T15:36:31.307Z"
     },
     {
       "kind": "publication",
@@ -1674,8 +1723,8 @@
       "scope": "boe-discovery",
       "id": "publication:BOE-A-2026-25021",
       "firstSeen": "2026-11-30T20:25:25.105Z",
-      "occurrences": 1,
-      "status": "pending",
+      "occurrences": 2,
+      "status": "reviewed",
       "history": [
         {
           "at": "2026-11-30T20:25:25.105Z",
@@ -1693,10 +1742,17 @@
             "groups": [],
             "signature": "50669c0c1e28e6b1be611672de0ce6b903d4f036a2e7a1497a1e48085bc16491"
           }
+        },
+        {
+          "at": "2026-12-05T15:36:31.307Z",
+          "action": "reviewed",
+          "actor": "molinero95",
+          "evidence": "Read the complete original BOE-A-2026-25021 (28 November 2026): Congress ratifies RDL 38/2026 without supplying replacement parameter text or changing its applicability dates. This reviews the ratification notice only. Keep publication:BOE-A-2026-24120 pending for the complete 2027 baseline, primary-source/AEAT verification and independent boundary tests; preserve the 2026 calculator. See docs/source-reviews/2026-12-01.md.",
+          "reviewId": "2026-12-01:publication:BOE-A-2026-25021"
         }
       ],
       "active": true,
-      "lastSeen": "2026-11-30T20:25:25.105Z"
+      "lastSeen": "2026-12-05T15:36:31.307Z"
     }
   ]
 }

@@ -13,7 +13,7 @@
   },
   "pp2024": {
     "url": "https://www.pp.es/actualidad/articulos/pp-proponebonificaciones-fiscales-jovenes-primeros-cuatro-anos-su-vida-laboral/",
-    "sha256": "70e0d5b5a405296184f1c650396a4e6d3903093edb6d59fc4ef6d90c65636a61",
+    "sha256": "bdbb2c569ff8ff376dc336db3f2528f41a45df8c07fd01faf5cbfb8882fed73c",
     "fingerprintMethod": "sha256:cf-email-v1"
   },
   "podemos2025": {
@@ -26,15 +26,15 @@
   },
   "ciudadanos2023families": {
     "url": "https://www.ciudadanos-cs.org/prensa/ciudadanos-propone-el-plan-mas-ambicioso-de-fomento-de-la-natalidad-con-ayudas-directas-y-deducciones-fiscales-por-el-segundo-hijo/13363",
-    "sha256": "ffbdf388c840bbda80370067f44939e8c4500507506258676b7d38f16233a50b"
+    "sha256": "4fe878af8d75853e4673ce0a6f5e23d4231733fa9bda3209546324e4341db3bd"
   },
   "fiscal:lirpf": {
     "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2006-20764/metadatos",
-    "sha256": "08098c9d7b744b43009f2a8618a02278e39ccf073ec2f3b07d51d2c7020556e5"
+    "sha256": "a1c0c0eb53b6660259413430826296d2940651a65762b31c58b980dcf6f7b61d"
   },
   "fiscal:rirpf": {
     "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2007-6820/metadatos",
-    "sha256": "8a52ca8ee8e3b36744619b3eff05463377608e262fbe5d74c38d2a5c0240cb5c"
+    "sha256": "5aa96a57952a4557441fb30ead7caf4ba9b4a236942c4d140dafa299f38676d2"
   },
   "fiscal:aeatwithholding2026": {
     "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Programas_ayuda/Retenciones/2026/Algoritmo%20Retenciones-2026_10sept.pdf",
