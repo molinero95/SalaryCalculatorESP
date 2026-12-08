@@ -239,7 +239,7 @@ function renderBrackets(container, scenario, reference, { recalculate, rerender 
     .join('');
 
   container.innerHTML = `
-    <p class="help">${t('groupBracketsHelp')}</p>
+    <p class="help">${t(bracketKey === 'withholdingBrackets' ? 'separateWithholdingHelp' : scenario.incomeTax.useSeparateWithholding ? 'annualBracketsHelp' : 'groupBracketsHelp')}</p>
     <label class="inline-field">${t('template')}
       <select data-preset><option value="">${t('custom')}</option>${presetOptions}</select>
     </label>

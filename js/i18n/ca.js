@@ -422,4 +422,6 @@ export default {
     '29N 2026 · Fitxa informativa. Programa, secció 3.3: rebaixa decreixent fins a 27.000 €, més trams des de 120.000 € fins a un 52 % des de 300.000 €, acostar capital i treball i suprimir deduccions de plans individuals. Falten fórmula, trams complets i repartiment estatal/autonòmic. Calculadora de campanya: suposa una rebaixa lineal entre 18.000 i 27.000 € bruts, també per a autònoms; tipus propis del 47 % entre 120.000 i 200.000 €, 50 % fins a 300.000 € i 52 % després, i escala de l’estalvi del 19 al 40 %. Són supòsits d’aquella calculadora, no paràmetres del programa; aquí no s’apliquen.',
   proposalAnnualUnavailable:
     'IRPF anual no disponible: la base supera el límit documentat de l’escala parcial. El programa deixa un tram sense especificar; no s’estima la quota ni l’estalvi.',
+  annualBracketsHelp:
+    'Escala de referència de l’IRPF anual (estatal + autonòmica general). S’aplica l’escala de la teva comunitat en calcular la renda. La retenció de nòmina utilitza la seva escala independent.',
 };

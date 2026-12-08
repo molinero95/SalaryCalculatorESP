@@ -424,4 +424,6 @@ export default {
     '29N 2026 · Informazio fitxa. Programa, 3.3 atala: beherapen txikiagoa 27.000 €-ra arte, tarte gehiago 120.000 €-tik aurrera eta % 52, 300.000 €-tik aurrera; kapitala eta lana hurbildu eta banakako planen kenkariak kendu. Formula, tarte osoak eta estatu/autonomia banaketa falta dira. Kanpainako kalkulagailuak bere hipotesiak erabiltzen ditu: beherapen lineala 18.000–27.000 € gordinen artean, autonomoentzat ere; % 47, 120.000–200.000 € artean; % 50, 300.000 €-ra arte; eta % 52 hortik gora, eta aurrezki eskala % 19–40. Kalkulagailuaren hipotesiak dira, ez programako parametroak; hemen ez dira aplikatzen.',
   proposalAnnualUnavailable:
     'Urteko PFEZa ez dago eskuragarri: oinarriak eskala partzialaren muga dokumentatua gainditzen du. Programak tarte bat zehaztu gabe uzten du; ez da kuota edo aurrezkia kalkulatzen.',
+  annualBracketsHelp:
+    'Urteko PFEZaren erreferentzia eskala (estatua + autonomia orokorra). Errenta kalkulatzean zure erkidegoko eskala aplikatzen da. Nominaren atxikipenak bere eskala independentea erabiltzen du.',
 };

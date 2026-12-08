@@ -415,4 +415,6 @@ export default {
     '29N 2026 · Ficha informativa. Programa, sección 3.3: rebaixa decrecente ata 27.000 €, máis tramos desde 120.000 € ata un 52 % desde 300.000 €, achegar capital e traballo e suprimir deducións de plans individuais. Faltan fórmula, tramos completos e reparto estatal/autonómico. Calculadora de campaña: supón unha rebaixa lineal entre 18.000 e 27.000 € brutos, tamén para autónomos; tipos propios do 47 % entre 120.000 e 200.000 €, 50 % ata 300.000 € e 52 % despois, e escala do aforro do 19 ao 40 %. Son supostos desa calculadora, non parámetros do programa; aquí non se aplican.',
   proposalAnnualUnavailable:
     'IRPF anual non dispoñible: a base supera o límite documentado da escala parcial. O programa deixa un tramo sen especificar; non se estima a cota nin o aforro.',
+  annualBracketsHelp:
+    'Escala de referencia do IRPF anual (estatal + autonómica xeral). Aplícase a escala da túa comunidade ao calcular a renda. A retención da nómina usa a súa escala independente.',
 };

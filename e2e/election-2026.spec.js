@@ -39,6 +39,7 @@ for (const language of ['es', 'ca', 'eu', 'gl', 'en']) {
     });
     await page.selectOption('#proposal-select', 'podemos2026');
     await expect(page.locator('#simulation-proposal-info')).toContainText(messages.proposalPodemos2026Note);
+    await expect(page.locator('#settings-simulation [data-brackets] > .help')).toHaveText(messages.annualBracketsHelp);
     await expect(page.locator('.result-simulation .headline strong')).toHaveText(pay);
     await expect(page.locator('#difference')).toContainText(saving);
     await page.locator('#salary').fill('110000');

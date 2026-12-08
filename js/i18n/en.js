@@ -419,4 +419,6 @@ export default {
     '29N 2026 · Information only. Programme section 3.3: tapering relief to €27,000, more bands from €120,000 reaching 52% from €300,000, closer capital/work taxation and removal of individual pension deductions. The formula, full bands and state/regional allocation are missing. Campaign calculator: assumes linear relief from €18,000 to €27,000 gross, also for self-employed; its own 47% rate for €120,000–200,000, 50% to €300,000 and 52% above, plus a 19–40% savings scale. These are calculator assumptions, not programme parameters; they are not applied here.',
   proposalAnnualUnavailable:
     'Annual IRPF unavailable: the base exceeds the documented limit of this partial scale. The programme leaves a band unspecified; no annual liability or saving is estimated.',
+  annualBracketsHelp:
+    'Annual IRPF reference scale (state + general regional share). Your community’s scale applies when estimating the annual return. Payroll withholding uses its separate scale.',
 };
