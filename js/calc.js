@@ -3,7 +3,7 @@
 import { foralAdditionalIncome } from './domain/foral-assessment.js';
 import { pensionPlan } from './domain/pension.js';
 import { GENERAL_REGIONAL_SCALE, combineScales } from './defaults.js';
-import { applyScale, withholding, annualTax, employmentIncome } from './tax.js';
+import { applyScale, withholding, annualTax, employmentIncome, IncompleteAnnualScaleError } from './tax.js';
 import { isForal, unsupportedFiscalProfile, unsupportedFiscalScenario } from './domain/fiscal-profile.js';
 import { foralEmploymentIncome, foralWithholding, foralAnnualTax } from './foral-tax.js';
 export { applyScale } from './tax.js';
@@ -264,4 +264,14 @@ export function computePayroll(input, scenario, grossAnnual = grossAnnualOf(inpu
         ? ((employer.total + employee.total + incomeTax.withheld - refund) / (totalPay + employer.total)) * 100
         : 0,
   };
+}
+
+/** Missing proposal bands suppress the annual comparison, never invent a quota. */
+export function availablePayroll(input, scenario, grossAnnual) {
+  try {
+    return computePayroll(input, scenario, grossAnnual);
+  } catch (error) {
+    if (error instanceof IncompleteAnnualScaleError) return null;
+    throw error;
+  }
 }

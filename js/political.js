@@ -39,6 +39,8 @@ export function proposalScenario(id, name) {
 export function indexedScenario(base, percent, name) {
   const factor = 1 + percent / 100;
   const scenario = clone(base);
+  if (scenario.incomeTax.annualScaleMaxBase)
+    scenario.incomeTax.annualScaleMaxBase = round2(scenario.incomeTax.annualScaleMaxBase * factor);
   scenario.incomeTax.brackets = scenario.incomeTax.brackets.map(({ upTo, rate }) => ({
     upTo: upTo === null ? null : round2(upTo * factor),
     rate,

@@ -15,6 +15,11 @@ export function validateCatalogue(catalogue) {
       if (typeof p[key] !== 'string' || !p[key].trim()) throw new Error(`Missing ${key}: ${p.id}`);
     const url = new URL(p.url);
     if (url.protocol !== 'https:' || url.username || url.password) throw new Error('Source must be public HTTPS');
+    for (const source of p.additionalSources ?? []) {
+      const extraUrl = new URL(source.url);
+      if (extraUrl.protocol !== 'https:' || extraUrl.username || extraUrl.password || !source.title)
+        throw new Error('Invalid additional source');
+    }
     if (!/^\d{4}-\d{2}(-\d{2})?$/.test(p.date) || !/^\d{4}-\d{2}-\d{2}$/.test(p.verifiedAt))
       throw new Error('Invalid date');
     if (!['official', 'secondary'].includes(p.sourceType)) throw new Error('Invalid source type');
@@ -34,6 +39,7 @@ export function validateCatalogue(catalogue) {
     for (const [key, value] of Object.entries(tax)) {
       if (
         ![
+          'annualScaleMaxBase',
           'brackets',
           'withholdingBrackets',
           'useSeparateWithholding',
@@ -53,11 +59,17 @@ export function validateCatalogue(catalogue) {
     }
     if (!Array.isArray(tax.brackets) || !tax.brackets.length) throw new Error('Missing brackets');
     if (tax.useSeparateWithholding && !tax.withholdingBrackets?.length) throw new Error('Missing withholding scale');
+    if (tax.annualScaleMaxBase && tax.brackets.at(-1).upTo !== tax.annualScaleMaxBase)
+      throw new Error('Bounded annual scale must end at its supported base');
     for (const brackets of [tax.brackets, ...(tax.withholdingBrackets ? [tax.withholdingBrackets] : [])]) {
       let previous = 0;
       brackets.forEach(({ upTo, rate }, i) => {
         if (!Number.isFinite(rate) || rate < 0 || rate > 100) throw new Error('Invalid rate');
-        if (i === brackets.length - 1 ? upTo !== null : !Number.isFinite(upTo) || upTo <= previous)
+        if (
+          i === brackets.length - 1
+            ? upTo !== null && !(brackets === tax.brackets && tax.annualScaleMaxBase === upTo && upTo > previous)
+            : !Number.isFinite(upTo) || upTo <= previous
+        )
           throw new Error('Invalid bracket limits');
         previous = upTo;
       });

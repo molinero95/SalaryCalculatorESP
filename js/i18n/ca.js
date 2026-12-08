@@ -410,4 +410,16 @@ export default {
   compareChartDesc: 'Diferència neta anual respecte a la normativa vigent, segons el salari brut.',
   newSimulation: '+ Nova simulació',
   removeSimulation: 'Eliminar simulació',
+  proposalPodemos2026Note:
+    '29N 2026 · Escenari parcial de l’IRPF anual estatal (mesura 48, p. 21): 9 % al primer tram i 23 % entre 60.000 i 99.000 €. Es mantenen com a supòsits els límits i tipus intermedis actuals, mínims, reduccions, pensions i regles autonòmiques. La retenció de nòmina no canvia; no s’aplica la reforma de l’SMI. El text deixa un buit entre 99.000 i 100.000 €: no calculem bases superiors a 99.000 € ni representem aquest escenari als gràfics salarials. També publica 24 % entre 100.000 i 199.999 €, 25,5 % entre 200.000 i 299.999 €, 27 % entre 300.000 i 499.999 € i 28,5 % des de 500.000 €; queden documentats sense omplir el buit. S’exclouen capital i eliminació de deduccions. Només règim comú; proposta, no llei vigent.',
+  proposalPp2026Note:
+    '29N 2026 · Fitxa informativa. Mesures 177–179: elevar mínims personals i familiars, protegir l’SMI i deflactar; per a joves de 18 a 35 anys, rebaixes del 100/75/50/25 % els primers quatre anys tributant. Falten nous mínims, factor de deflactació, escala completa, historial de tributació i regles d’aplicació. No es calcula estalvi ni retenció.',
+  proposalPsoe2026Note:
+    '29N 2026 · Fitxa informativa. Mesura 88: deducció estatal progressiva vinculada a pujades de preus. Mesura 134: crèdit reemborsable per descendents i protecció de l’SMI. Falten imports, llindars, activació, requisits i fórmula de retirada. No es calcula estalvi ni s’infereix una nova retenció.',
+  proposalVox2026Note:
+    '29N 2026 · Fitxa informativa. El programa (mesura 2) proposa simplificar i abaixar l’IRPF, amb rebaixes per fills, sense escala completa ni fórmula. L’anunci oficial d’Almeria del 19/11 cita 22.000 € exempts i tipus del 15/25 % amb llindar de 70.000 €; no concreta repartiment estatal/autonòmic, mecanisme del mínim ni retencions. No es reutilitza la plantilla de 2024 ni es dona per eliminat el tram autonòmic.',
+  proposalFrenteAmplio2026Note:
+    '29N 2026 · Fitxa informativa. Programa, secció 3.3: rebaixa decreixent fins a 27.000 €, més trams des de 120.000 € fins a un 52 % des de 300.000 €, acostar capital i treball i suprimir deduccions de plans individuals. Falten fórmula, trams complets i repartiment estatal/autonòmic. Calculadora de campanya: suposa una rebaixa lineal entre 18.000 i 27.000 € bruts, també per a autònoms; tipus propis del 47 % entre 120.000 i 200.000 €, 50 % fins a 300.000 € i 52 % després, i escala de l’estalvi del 19 al 40 %. Són supòsits d’aquella calculadora, no paràmetres del programa; aquí no s’apliquen.',
+  proposalAnnualUnavailable:
+    'IRPF anual no disponible: la base supera el límit documentat de l’escala parcial. El programa deixa un tram sense especificar; no s’estima la quota ni l’estalvi.',
 };
