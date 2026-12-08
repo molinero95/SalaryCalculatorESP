@@ -5,6 +5,7 @@ export const CURRENT_SCENARIO = {
   name: '',
   proposal: '', // id in PROPOSALS when the scenario comes from a party proposal
   incomeTax: {
+    annualScaleMaxBase: 0, // 0: complete scale; otherwise no annual estimate above this reviewed limit.
     useSeparateWithholding: false,
     withholdingBrackets: [
       { upTo: 12450, rate: 19 },
@@ -201,8 +202,10 @@ export function combineScales(a, b, roundRates = true) {
   const limits = [...new Set([...a, ...b].map((br) => br.upTo).filter((x) => x !== null))].sort((x, y) => x - y);
   const rateAt = (scale, amount) => scale.find((br) => br.upTo === null || amount < br.upTo).rate;
 
+  const ceiling = Math.min(a.at(-1).upTo ?? Infinity, b.at(-1).upTo ?? Infinity);
+  const boundaries = Number.isFinite(ceiling) ? limits.filter((limit) => limit <= ceiling) : [...limits, null];
   let from = 0;
-  return [...limits, null].map((upTo) => {
+  return boundaries.map((upTo) => {
     const probe = upTo === null ? from + 1 : (from + upTo) / 2;
     const rate = rateAt(a, probe) + rateAt(b, probe);
     const bracket = { upTo, rate: roundRates ? +rate.toFixed(2) : rate };

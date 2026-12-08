@@ -403,4 +403,18 @@ export default {
   compareChartDesc: 'Diferenza neta anual fronte á normativa vixente, segundo o salario bruto.',
   newSimulation: '+ Nova simulación',
   removeSimulation: 'Eliminar simulación',
+  proposalPodemos2026Note:
+    '29N 2026 · Escenario parcial do IRPF anual estatal (medida 48, p. 21): 9 % no primeiro tramo e 23 % entre 60.000 e 99.000 €. Mantéñense como supostos os límites e tipos intermedios actuais, mínimos, reducións, pensións e regras autonómicas. A retención da nómina non cambia; non se aplica a reforma do SMI. O texto deixa un baleiro entre 99.000 e 100.000 €: non calculamos bases superiores a 99.000 € nin representamos este escenario nas gráficas salariais. Tamén publica 24 % entre 100.000 e 199.999 €, 25,5 % entre 200.000 e 299.999 €, 27 % entre 300.000 e 499.999 € e 28,5 % desde 500.000 €; quedan documentados sen cubrir o baleiro. Exclúense capital e eliminación de deducións. Só réxime común; proposta, non lei vixente.',
+  proposalPp2026Note:
+    '29N 2026 · Ficha informativa. Medidas 177–179: elevar mínimos persoais e familiares, protexer o SMI e deflactar; para mozos de 18 a 35 anos, rebaixas do 100/75/50/25 % nos primeiros catro anos tributando. Faltan novos mínimos, factor de deflactación, escala completa, historial de tributación e regras de aplicación. Non se calcula aforro nin retención.',
+  proposalPsoe2026Note:
+    '29N 2026 · Ficha informativa. Medida 88: dedución estatal progresiva ligada a subas de prezos. Medida 134: crédito reembolsable por descendentes e protección do SMI. Faltan importes, limiares, activación, requisitos e fórmula de retirada. Non se calcula aforro nin se infire unha nova retención.',
+  proposalVox2026Note:
+    '29N 2026 · Ficha informativa. O programa (medida 2) propón simplificar e baixar o IRPF, con rebaixas por fillos, sen escala completa nin fórmula. O anuncio oficial de Almería do 19/11 cita 22.000 € exentos e tipos do 15/25 % co limiar de 70.000 €; non concreta reparto estatal/autonómico, mecanismo do mínimo nin retencións. Non se reutiliza o modelo de 2024 nin se dá por eliminado o tramo autonómico.',
+  proposalFrenteAmplio2026Note:
+    '29N 2026 · Ficha informativa. Programa, sección 3.3: rebaixa decrecente ata 27.000 €, máis tramos desde 120.000 € ata un 52 % desde 300.000 €, achegar capital e traballo e suprimir deducións de plans individuais. Faltan fórmula, tramos completos e reparto estatal/autonómico. Calculadora de campaña: supón unha rebaixa lineal entre 18.000 e 27.000 € brutos, tamén para autónomos; tipos propios do 47 % entre 120.000 e 200.000 €, 50 % ata 300.000 € e 52 % despois, e escala do aforro do 19 ao 40 %. Son supostos desa calculadora, non parámetros do programa; aquí non se aplican.',
+  proposalAnnualUnavailable:
+    'IRPF anual non dispoñible: a base supera o límite documentado da escala parcial. O programa deixa un tramo sen especificar; non se estima a cota nin o aforro.',
+  annualBracketsHelp:
+    'Escala de referencia do IRPF anual (estatal + autonómica xeral). Aplícase a escala da túa comunidade ao calcular a renda. A retención da nómina usa a súa escala independente.',
 };

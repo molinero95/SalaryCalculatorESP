@@ -63,7 +63,10 @@ function summaryStrip(names, current, simulation) {
     </table>`;
 }
 
-export function renderResults({ cards, summary, sticky }, { names, current, simulation }) {
+export function renderResults(
+  { cards, summary, sticky },
+  { names, current, simulation, unavailable = 'foralScenarioUnsupported' },
+) {
   if (!simulation) {
     const options = {
       showRefund: Math.abs(current.incomeTax.refund) >= 0.5,
@@ -72,7 +75,7 @@ export function renderResults({ cards, summary, sticky }, { names, current, simu
     };
     cards.innerHTML =
       resultCard('current', names.current, current, undefined, options) +
-      `<article class="result result-simulation"><header><span class="chip chip-simulation">${t('simulation')}</span><h3>${escapeHtml(names.simulation)}</h3></header><p class="warning">${t('foralScenarioUnsupported')}</p></article>`;
+      `<article class="result result-simulation"><header><span class="chip chip-simulation">${t('simulation')}</span><h3>${escapeHtml(names.simulation)}</h3></header><p class="warning">${t(unavailable)}</p></article>`;
     summary.textContent = '';
     sticky.textContent = '';
     return;

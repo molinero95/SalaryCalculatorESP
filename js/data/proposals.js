@@ -241,6 +241,84 @@ export const PROPOSALS = {
       },
     ],
   },
+  podemos2026: {
+    id: 'podemos2026',
+    party: 'Podemos',
+    title: '29N 2026 · Paz, casa y trabajo · medida 48, p. 21',
+    date: '2026-11',
+    url: 'https://podemos.info/wp-content/uploads/2026/11/29N-programa-Podemos.-Paz-casa-y-trabajo.pdf#page=21',
+    note: 'proposalPodemos2026Note',
+    status: 'partial',
+    verifiedAt: '2026-12-08',
+    sourceType: 'official',
+    limitations: [
+      'Annual state scale component only. Current thresholds up to 60,000, intermediate rates, personal/family minima, reductions, pension deductions and regional rules are explicit retained assumptions. Current payroll withholding is unchanged, including below SMI; the proposed SMI reform is not implemented.',
+      'Measure 48 literally ends the 23% band at 99,000 and starts 24% at 100,000. No rate is inferred for (99,000, 100,000). Annual estimates above 99,000 are unavailable, including higher bases that cross this gap. Bounded scenarios are omitted from salary-range charts.',
+      'Published state rates: 9% first band; 23% from 60,000 to 99,000; 24% from 100,000 to 199,999; 25.5% from 200,000 to 299,999; 27% from 300,000 to 499,999; 28.5% from 500,000. Upper-bound continuity and cent handling are unspecified; these upper bands are documented, not executable.',
+      'Capital-income convergence, removal of pension deductions and other programme measures are excluded. Common regime only; not enacted law.',
+    ],
+    history: [
+      {
+        date: '2026-12-08',
+        description:
+          'Review official 29N 2026 sources; keep historical entries and distinguish programme text from campaign assumptions. Publication month only; election date is not a publication date.',
+      },
+    ],
+    changes: {
+      incomeTax: {
+        annualScaleMaxBase: 99000,
+        brackets: [
+          {
+            upTo: 12450,
+            rate: 18.5,
+          },
+          {
+            upTo: 20200,
+            rate: 24,
+          },
+          {
+            upTo: 35200,
+            rate: 30,
+          },
+          {
+            upTo: 60000,
+            rate: 37,
+          },
+          {
+            upTo: 99000,
+            rate: 45.5,
+          },
+        ],
+        useSeparateWithholding: true,
+        withholdingBrackets: [
+          {
+            upTo: 12450,
+            rate: 19,
+          },
+          {
+            upTo: 20200,
+            rate: 24,
+          },
+          {
+            upTo: 35200,
+            rate: 30,
+          },
+          {
+            upTo: 60000,
+            rate: 37,
+          },
+          {
+            upTo: 300000,
+            rate: 45,
+          },
+          {
+            upTo: null,
+            rate: 47,
+          },
+        ],
+      },
+    },
+  },
 };
 
 export const UNMODELLED_PROPOSALS = [
@@ -341,6 +419,110 @@ export const UNMODELLED_PROPOSALS = [
         date: '2026-10-10',
         description:
           'Review official press release dated 4 May 2023; retain as informational without invented parameters.',
+      },
+    ],
+  },
+  {
+    id: 'pp2026',
+    party: 'PP',
+    title: '29N 2026 · La Reconstrucción Nacional · medidas 177–179',
+    date: '2026-11',
+    url: 'https://www.pp.es/storage/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=47',
+    note: 'proposalPp2026Note',
+    status: 'unmodelled',
+    verifiedAt: '2026-12-08',
+    sourceType: 'official',
+    limitations: [
+      'Programme measures 177–179: increased personal/family minima, SMI-linked exemption, deflation, and youth relief ages 18–35 (100/75/50/25% in first four tax-paying years). No replacement scale, deflation factor or new minimum amounts. Tax-paying-year history and full eligibility/mechanism are missing; no numerical scenario.',
+    ],
+    history: [
+      {
+        date: '2026-12-08',
+        description:
+          'Review official 29N 2026 sources; keep historical entries and distinguish programme text from campaign assumptions. Publication month only; election date is not a publication date.',
+      },
+    ],
+  },
+  {
+    id: 'psoe2026',
+    party: 'PSOE',
+    title: '29N 2026 · La fuerza de la gente · medidas 88 y 134',
+    date: '2026-11',
+    url: 'https://www.psoe.es/media-content/2026/11/PROGRAMAPSOE29N26.pdf#page=37',
+    note: 'proposalPsoe2026Note',
+    status: 'unmodelled',
+    verifiedAt: '2026-12-08',
+    sourceType: 'official',
+    limitations: [
+      'Measure 88 (pp. 37–38): progressive state IRPF credit activated by rising prices; amount, activation test and income thresholds absent. Measure 134 (p. 50): refundable descendant credit and SMI protection; amounts, eligibility and phase-out absent. No replacement scale or withholding rules inferred.',
+    ],
+    history: [
+      {
+        date: '2026-12-08',
+        description:
+          'Review official 29N 2026 sources; keep historical entries and distinguish programme text from campaign assumptions. Publication month only; election date is not a publication date.',
+      },
+    ],
+  },
+  {
+    id: 'vox2026',
+    party: 'Vox',
+    title: '29N 2026 · Es sentido común · medida 2, p. 9',
+    date: '2026-11',
+    url: 'https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=9',
+    note: 'proposalVox2026Note',
+    status: 'unmodelled',
+    verifiedAt: '2026-12-08',
+    sourceType: 'official',
+    limitations: [
+      'Programme measure 2 promises simpler/lower IRPF and child-related rate relief without a complete scale or formula. Official Almería campaign announcement of 19 November mentions 22,000 exempt and 15/25% around 70,000, but does not define the state/regional split, minimum mechanism or withholding procedure. These are separate sources, not permission to reuse bill 122/000084 (2024). The regional component is not assumed abolished.',
+    ],
+    history: [
+      {
+        date: '2026-12-08',
+        description:
+          'Review official 29N 2026 sources; keep historical entries and distinguish programme text from campaign assumptions. Publication month only; election date is not a publication date.',
+      },
+    ],
+    additionalSources: [
+      {
+        title: 'Vox · anuncio de campaña, Almería',
+        date: '2026-11-19',
+        url: 'https://www.voxespana.es/noticias/vox-apuesta-por-una-bajada-fiscal-historica-y-menos-regulacion-ante-la-ruina-de-las-pymes-y-los-autonomos-20261119?provincia=almeria',
+      },
+    ],
+  },
+  {
+    id: 'frenteamplio2026',
+    party: 'Frente Amplio',
+    title: '29N 2026 · Un programa como una casa · sección 3.3',
+    date: '2026-11',
+    url: 'https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf',
+    note: 'proposalFrenteAmplio2026Note',
+    status: 'unmodelled',
+    verifiedAt: '2026-12-08',
+    sourceType: 'official',
+    limitations: [
+      'Programme section 3.3 promises tapering employment relief to 27,000; more bands from 120,000 reaching 52% from 300,000; convergence of capital and work taxation; removal of individual pension deductions. It lacks the taper formula, full bands, state/regional allocation and new withholding procedure.',
+      'Official campaign calculator is a different evidence layer: it assumes linear tapering from 18,000 to 27,000 gross, also for self-employed; own intermediate general rates 47% (120,000–200,000), 50% (200,000–300,000), 52% thereafter; own savings scale 19–40%. These are calculator assumptions, not published programme parameters and are not implemented here.',
+    ],
+    history: [
+      {
+        date: '2026-12-08',
+        description:
+          'Review official 29N 2026 sources; keep historical entries and distinguish programme text from campaign assumptions. Publication month only; election date is not a publication date.',
+      },
+    ],
+    additionalSources: [
+      {
+        title: 'Frente Amplio · programa, sección 3.3',
+        date: '2026-12-01',
+        url: 'https://frenteamplio.info/programa/irpf-y-rentas-del-capital/',
+      },
+      {
+        title: 'Frente Amplio · calculadora de campaña y supuestos',
+        date: '',
+        url: 'https://frenteamplio.info/calculadora/',
       },
     ],
   },

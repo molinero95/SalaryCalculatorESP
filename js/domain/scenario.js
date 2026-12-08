@@ -3,7 +3,7 @@ import { CURRENT_SCENARIO, clone } from '../defaults.js';
 
 export const isPlainObject = (value) => value !== null && typeof value === 'object' && !Array.isArray(value);
 
-const isValidBrackets = (brackets) =>
+const isValidBrackets = (brackets, maxBase = 0) =>
   Array.isArray(brackets) &&
   brackets.length > 0 &&
   brackets.length <= 100 &&
@@ -16,7 +16,7 @@ const isValidBrackets = (brackets) =>
         ? i === brackets.length - 1
         : Number.isFinite(b.upTo) && b.upTo > (i ? brackets[i - 1].upTo : 0)),
   ) &&
-  brackets.at(-1).upTo === null;
+  (brackets.at(-1).upTo === null || (maxBase > 0 && brackets.at(-1).upTo === maxBase));
 
 /**
  * Deep-merges untrusted `override` (saved state, shared link, imported file) into
@@ -30,7 +30,14 @@ export function merge(base, override) {
   if (isPlainObject(base)) {
     if (!isPlainObject(override)) return base;
     return Object.fromEntries(
-      Object.entries(base).map(([key, value]) => [key, key in override ? merge(value, override[key]) : value]),
+      Object.entries(base).map(([key, value]) => [
+        key,
+        key === 'brackets' && isValidBrackets(override[key], override.annualScaleMaxBase)
+          ? clone(override[key])
+          : key in override
+            ? merge(value, override[key])
+            : value,
+      ]),
     );
   }
   if (typeof base === 'number') return Number.isFinite(override) && override >= 0 ? override : base;

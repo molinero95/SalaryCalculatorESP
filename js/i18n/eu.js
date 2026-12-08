@@ -412,4 +412,18 @@ export default {
   compareChartDesc: 'Urteko diferentzia garbia indarreko araudiarekiko, soldata gordinaren arabera.',
   newSimulation: '+ Simulazio berria',
   removeSimulation: 'Simulazioa ezabatu',
+  proposalPodemos2026Note:
+    '29N 2026 · Estatuko urteko PFEZaren agertoki partziala (48. neurria, 21. or.): % 9 lehen tartean eta % 23, 60.000 eta 99.000 € artean. Egungo tarteko mugak eta tasak, minimoak, murrizketak, pentsioak eta autonomia arauak hipotesi gisa mantentzen dira. Nominaren atxikipena ez da aldatzen; LGSaren erreforma ez da aplikatzen. Testuak hutsunea uzten du 99.000 eta 100.000 € artean: ez dugu 99.000 €-tik gorako oinarririk kalkulatzen, ezta agertokia soldata grafikoetan marrazten ere. Hauek ere argitaratzen ditu: % 24, 100.000–199.999 €; % 25,5, 200.000–299.999 €; % 27, 300.000–499.999 €; eta % 28,5, 500.000 €-tik aurrera. Dokumentatuta daude, hutsunea bete gabe. Kapitala eta kenkarien ezabaketa kanpo daude. Araubide erkidea soilik; proposamena, ez indarreko legea.',
+  proposalPp2026Note:
+    '29N 2026 · Informazio fitxa. 177–179 neurriak: minimo pertsonalak eta familiakoak igo, LGSa babestu eta deflaktatu; 18–35 urtekoentzat, % 100/75/50/25eko beherapenak zergak ordaintzen dituzten lehen lau urteetan. Minimo berriak, deflaktazio faktorea, eskala osoa, zerga historia eta aplikazio arauak falta dira. Ez da aurrezkirik edo atxikipenik kalkulatzen.',
+  proposalPsoe2026Note:
+    '29N 2026 · Informazio fitxa. 88. neurria: prezioen igoerei lotutako estatuko kenkari progresiboa. 134. neurria: ondorengoengatiko kreditu itzulgarria eta LGSaren babesa. Zenbatekoak, atalaseak, aktibazioa, baldintzak eta kentzeko formula falta dira. Ez da aurrezkirik kalkulatzen, ezta atxikipen berririk ondorioztatzen ere.',
+  proposalVox2026Note:
+    '29N 2026 · Informazio fitxa. Programak (2. neurria) PFEZa sinplifikatzea eta jaistea proposatzen du, seme-alabengatiko beherapenekin, eskala osorik edo formularik gabe. Almeriako 19/11ko iragarpen ofizialak 22.000 € salbuetsi eta % 15/25eko tasak aipatzen ditu, 70.000 €-ko atalasearekin; estatuaren eta autonomiaren arteko banaketa, minimoaren mekanismoa eta atxikipenak zehaztu gabe. Ez da 2024ko txantiloia berrerabiltzen, eta autonomia tartea ez da ezabatutzat jotzen.',
+  proposalFrenteAmplio2026Note:
+    '29N 2026 · Informazio fitxa. Programa, 3.3 atala: beherapen txikiagoa 27.000 €-ra arte, tarte gehiago 120.000 €-tik aurrera eta % 52, 300.000 €-tik aurrera; kapitala eta lana hurbildu eta banakako planen kenkariak kendu. Formula, tarte osoak eta estatu/autonomia banaketa falta dira. Kanpainako kalkulagailuak bere hipotesiak erabiltzen ditu: beherapen lineala 18.000–27.000 € gordinen artean, autonomoentzat ere; % 47, 120.000–200.000 € artean; % 50, 300.000 €-ra arte; eta % 52 hortik gora, eta aurrezki eskala % 19–40. Kalkulagailuaren hipotesiak dira, ez programako parametroak; hemen ez dira aplikatzen.',
+  proposalAnnualUnavailable:
+    'Urteko PFEZa ez dago eskuragarri: oinarriak eskala partzialaren muga dokumentatua gainditzen du. Programak tarte bat zehaztu gabe uzten du; ez da kuota edo aurrezkia kalkulatzen.',
+  annualBracketsHelp:
+    'Urteko PFEZaren erreferentzia eskala (estatua + autonomia orokorra). Errenta kalkulatzean zure erkidegoko eskala aplikatzen da. Nominaren atxikipenak bere eskala independentea erabiltzen du.',
 };

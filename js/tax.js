@@ -68,7 +68,16 @@ function currentAllowances() {
  * combined state + general regional scale. Each annual quota uses its own
  * scale and minimum, independently of payroll withholding.
  */
+export class IncompleteAnnualScaleError extends RangeError {}
+
 export function annualTax(input, p, base, grossEarnings) {
+  const maxBase = p.annualScaleMaxBase || 0;
+  const lastLimit = p.brackets.at(-1).upTo;
+  const coveredBase = lastLimit === null ? maxBase : maxBase ? Math.min(maxBase, lastLimit) : lastLimit;
+  if (coveredBase && base > coveredBase)
+    throw new IncompleteAnnualScaleError('Annual base crosses an unspecified proposal band');
+  // Closing the integration scale is safe only after checking its finite domain.
+  const annualBrackets = p.brackets.map((b, i) => (i === p.brackets.length - 1 ? { ...b, upTo: null } : b));
   const allowance = personalAllowance(input, p, true);
   // Art. 56.3 LIRPF: without its own minima a community uses the state amounts. A
   // reform marked state-only keeps today's amounts for the regional quota instead.
@@ -78,7 +87,7 @@ export function annualTax(input, p, base, grossEarnings) {
   const regionalAllowance = personalAllowance(input, regionalParameters, true);
   const regionalScale = REGIONAL_SCALES[input.region]?.brackets ?? GENERAL_REGIONAL_SCALE;
   const stateScale = combineScales(
-    p.brackets,
+    annualBrackets,
     GENERAL_REGIONAL_SCALE.map((b) => ({ ...b, rate: -b.rate })),
     false,
   );

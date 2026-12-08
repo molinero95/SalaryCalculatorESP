@@ -407,4 +407,18 @@ export default {
   compareChartDesc: 'Net annual difference vs current rules, by gross salary.',
   newSimulation: '+ New simulation',
   removeSimulation: 'Remove simulation',
+  proposalPodemos2026Note:
+    '29N 2026 · Partial annual state IRPF scenario (measure 48, p. 21): 9% in the first band and 23% between €60,000 and €99,000. Current lower thresholds and intermediate rates, minima, reductions, pensions and regional rules are retained assumptions. Payroll withholding is unchanged; the SMI reform is excluded. The text leaves a gap between €99,000 and €100,000: annual bases above €99,000 are unavailable and this scenario is omitted from salary charts. It also publishes 24% for €100,000–199,999, 25.5% for €200,000–299,999, 27% for €300,000–499,999 and 28.5% from €500,000; these are documented without filling the gap. Capital income and removal of deductions are excluded. Common regime only; a proposal, not current law.',
+  proposalPp2026Note:
+    '29N 2026 · Information only. Measures 177–179: higher personal/family minima, SMI protection and inflation indexing; ages 18–35 get 100/75/50/25% relief in their first four tax-paying years. Missing: new minima, indexing factor, full scale, tax-paying history and implementation rules. No savings or withholding calculated.',
+  proposalPsoe2026Note:
+    '29N 2026 · Information only. Measure 88: progressive state credit triggered by rising prices. Measure 134: refundable descendant credit and SMI protection. Amounts, thresholds, activation, eligibility and taper formula are missing. No savings calculated or replacement withholding inferred.',
+  proposalVox2026Note:
+    '29N 2026 · Information only. The programme (measure 2) promises simpler/lower IRPF and child relief without a full scale or formula. The official Almería announcement on 19 November mentions €22,000 exempt and 15/25% rates around €70,000, without defining state/regional allocation, minimum mechanism or withholding. The 2024 template is not reused and abolition of the regional component is not assumed.',
+  proposalFrenteAmplio2026Note:
+    '29N 2026 · Information only. Programme section 3.3: tapering relief to €27,000, more bands from €120,000 reaching 52% from €300,000, closer capital/work taxation and removal of individual pension deductions. The formula, full bands and state/regional allocation are missing. Campaign calculator: assumes linear relief from €18,000 to €27,000 gross, also for self-employed; its own 47% rate for €120,000–200,000, 50% to €300,000 and 52% above, plus a 19–40% savings scale. These are calculator assumptions, not programme parameters; they are not applied here.',
+  proposalAnnualUnavailable:
+    'Annual IRPF unavailable: the base exceeds the documented limit of this partial scale. The programme leaves a band unspecified; no annual liability or saving is estimated.',
+  annualBracketsHelp:
+    'Annual IRPF reference scale (state + general regional share). Your community’s scale applies when estimating the annual return. Payroll withholding uses its separate scale.',
 };

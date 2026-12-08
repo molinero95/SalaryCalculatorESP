@@ -10,7 +10,7 @@ import {
 } from './application/simulation-session.js';
 import { createSessionPersistence } from './infrastructure/session-persistence.js';
 import { bindPayrollForm } from './presentation/payroll-form.js';
-import { computePayroll, grossAnnualOf } from './calc.js';
+import { computePayroll, availablePayroll, grossAnnualOf } from './calc.js';
 import { CURRENT_SCENARIO, clone } from './defaults.js';
 import { LANGUAGES, DEFAULT_LANGUAGE, setLanguage, t, translateDocument } from './i18n/index.js';
 import { formatEuros, formatSignedEuros, formatPercent, formatCompactEuros, escapeHtml } from './format.js';
@@ -90,6 +90,7 @@ function renderComparisonChart() {
   if (
     unsupportedFiscalProfile(state.input) ||
     unsupportedFiscalScenario(state.input, state.current) ||
+    state.current.incomeTax.annualScaleMaxBase > 0 ||
     $('#chart-title').closest('section').hidden
   )
     return;
@@ -100,7 +101,9 @@ function renderComparisonChart() {
   const isDiff = state.chartMode === 'diff';
   const simulations = state.simulations
     .map((scenario, i) => ({ scenario, i }))
-    .filter(({ scenario }) => !unsupportedFiscalScenario(state.input, scenario))
+    .filter(
+      ({ scenario }) => !unsupportedFiscalScenario(state.input, scenario) && !scenario.incomeTax.annualScaleMaxBase,
+    )
     .map(({ scenario, i }) => ({
       name: simulationName(i),
       className: `series-${i + 2}`,
@@ -351,7 +354,7 @@ function renderProposalControls() {
       .join('');
   $('#other-proposals').innerHTML = UNMODELLED_PROPOSALS.map(
     (p) =>
-      `<li><strong>${p.party}</strong>: ${t(p.note)} <span class="muted">${t('proposalSource')}: ${sourceLink(p)}</span></li>`,
+      `<li><strong>${p.party}</strong>: ${t(p.note)} <span class="muted">${t('proposalSource')}: ${[p, ...(p.additionalSources ?? [])].map(sourceLink).join(' · ')}</span></li>`,
   ).join('');
   renderProposalInfo();
 }
@@ -388,8 +391,8 @@ function renderContext(current) {
   $('#percentile-text').textContent = t('percentileText', { p: percentile });
   $('#percentile-marker').style.left = `${percentile}%`;
 
-  $('#creep-text').parentElement.hidden = isForal(state.input.region);
-  if (isForal(state.input.region)) return;
+  $('#creep-text').parentElement.hidden = isForal(state.input.region) || state.current.incomeTax.annualScaleMaxBase > 0;
+  if ($('#creep-text').parentElement.hidden) return;
   const indexed = computePayroll(state.input, indexedScenario(state.current, INFLATION_SINCE_BRACKETS, ''));
   $('#creep-text').textContent = t('creepText', {
     year: BRACKETS_LAST_UPDATED,
@@ -422,16 +425,19 @@ function renderComparison() {
     { name: scenarioName('current'), result: current },
     ...selected.map((s) => ({
       ...s,
-      result: unsupportedFiscalScenario(state.input, s.scenario) ? null : computePayroll(state.input, s.scenario),
+      result: unsupportedFiscalScenario(state.input, s.scenario) ? null : availablePayroll(state.input, s.scenario),
+      unavailable:
+        !isForal(state.input.region) && s.scenario.incomeTax.annualScaleMaxBase
+          ? 'proposalAnnualUnavailable'
+          : 'foralScenarioUnsupported',
     })),
   ];
   $('#compare-table').innerHTML = `
     <table class="table">
       <thead><tr><th scope="col"></th><th scope="col">${t('rowNetAfterReturn')}</th><th scope="col">${t('difference')}</th><th scope="col">${t('effectiveRate')}</th></tr></thead>
       <tbody>${rows
-        .map(({ name, className, result }) => {
-          if (!result)
-            return `<tr><th scope="row">${escapeHtml(name)}</th><td colspan="3">${t('foralScenarioUnsupported')}</td></tr>`;
+        .map(({ name, className, result, unavailable }) => {
+          if (!result) return `<tr><th scope="row">${escapeHtml(name)}</th><td colspan="3">${t(unavailable)}</td></tr>`;
           const diff = result.netAnnualAfterReturn - current.netAnnualAfterReturn;
           const swatch = className ? `<span class="swatch ${className}"></span> ` : '';
           return `<tr><th scope="row">${swatch}${escapeHtml(name)}</th><td>${formatEuros(result.netAnnualAfterReturn)}</td><td>${className ? formatSignedEuros(diff) : '—'}</td><td>${result.effectiveRate === null ? '—' : formatPercent(result.effectiveRate)}</td></tr>`;
@@ -439,11 +445,19 @@ function renderComparison() {
         .join('')}</tbody>
     </table>`;
 
+  if (state.current.incomeTax.annualScaleMaxBase) {
+    $('#compare-chart').hidden = true;
+    $('#compare-chart').innerHTML = '';
+    $('#compare-legend').innerHTML = '';
+    return;
+  }
   const xs = [];
   for (let x = CHART_RANGE.from; x <= CHART_RANGE.to; x += CHART_RANGE.step * 2) xs.push(x);
   const baseline = xs.map((gross) => computePayroll(state.input, state.current, gross).netAnnualAfterReturn);
   const series = selected
-    .filter(({ scenario }) => !unsupportedFiscalScenario(state.input, scenario))
+    .filter(
+      ({ scenario }) => !unsupportedFiscalScenario(state.input, scenario) && !scenario.incomeTax.annualScaleMaxBase,
+    )
     .map(({ name, className, scenario }) => ({
       name,
       className,
@@ -563,8 +577,18 @@ function update() {
     foral ? (state.input.region === 'navarra' ? 'childrenNavarra' : 'childrenBasque') : 'children',
   );
   $('#foral-children-help').textContent = t(basque ? 'foralChildrenBasqueHelp' : 'foralChildrenNavarraHelp');
-  const unsupportedReference = unsupportedFiscalScenario(state.input, state.current);
-  const unsupportedSimulation = unsupportedFiscalScenario(state.input, state.simulation);
+  const referenceOutsideScale =
+    state.current.incomeTax.annualScaleMaxBase > 0 &&
+    !unsupportedFiscalProfile(state.input) &&
+    !unsupportedFiscalScenario(state.input, state.current) &&
+    !availablePayroll(state.input, state.current);
+  const simulationOutsideScale =
+    state.simulation.incomeTax.annualScaleMaxBase > 0 &&
+    !unsupportedFiscalProfile(state.input) &&
+    !unsupportedFiscalScenario(state.input, state.simulation) &&
+    !availablePayroll(state.input, state.simulation);
+  const unsupportedReference = unsupportedFiscalScenario(state.input, state.current) || referenceOutsideScale;
+  const unsupportedSimulation = unsupportedFiscalScenario(state.input, state.simulation) || simulationOutsideScale;
   const unsupported = unsupportedFiscalProfile(state.input) || unsupportedReference;
   const scope = $('#fiscal-scope');
   scope.hidden = !isForal(state.input.region);
@@ -575,7 +599,10 @@ function update() {
   for (const selector of outputSections) $(selector).closest('section').hidden = unsupported;
   $('#chart-title').closest('section').hidden =
     unsupported ||
-    !state.simulations.some((scenario) => !unsupportedFiscalScenario(state.input, scenario)) ||
+    state.current.incomeTax.annualScaleMaxBase > 0 ||
+    !state.simulations.some(
+      (scenario) => !unsupportedFiscalScenario(state.input, scenario) && !scenario.incomeTax.annualScaleMaxBase,
+    ) ||
     (foral &&
       [
         'foralRentalGross',
@@ -591,9 +618,13 @@ function update() {
   renderInputWarnings();
   if (unsupported) {
     // Say exactly what is missing where the results would be, instead of an empty area.
-    const issues = unsupportedReference ? ['foralIssueScenario'] : fiscalProfileIssues(state.input);
+    const issues = referenceOutsideScale
+      ? ['proposalAnnualUnavailable']
+      : unsupportedReference
+        ? ['foralIssueScenario']
+        : fiscalProfileIssues(state.input);
     $('#results').innerHTML =
-      `<div class="warning" role="status"><p>${escapeHtml(t(foral ? 'foralResultsHidden' : 'inKindResultsHidden'))}</p><ul>${issues
+      `<div class="warning" role="status"><p>${escapeHtml(t(referenceOutsideScale ? 'proposalAnnualUnavailable' : foral ? 'foralResultsHidden' : 'inKindResultsHidden'))}</p><ul>${issues
         .map((key) => `<li>${escapeHtml(t(key))}</li>`)
         .join('')}</ul></div>`;
     lastResults = null;
@@ -604,6 +635,7 @@ function update() {
   }
   const results = {
     names: scenarioNames(),
+    unavailable: simulationOutsideScale ? 'proposalAnnualUnavailable' : 'foralScenarioUnsupported',
     current: computePayroll(state.input, state.current),
     simulation: unsupportedSimulation ? null : computePayroll(state.input, state.simulation),
   };
