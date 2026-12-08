@@ -284,6 +284,18 @@
       "signature": "[\"https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2007-6820/metadatos\",\"5aa96a57952a4557441fb30ead7caf4ba9b4a236942c4d140dafa299f38676d2\"]",
       "evidence": "Fresh official metadata matches this signature, updated 20261125T122145Z. Read RDL 43/2026 art.2.4-6 and transitional provision (BOE-A-2026-24701), with consolidated RIRPF arts.33,109,110 and DT22: business estimation options/instalments, principally effective 2027, outside this employee calculator. No supported payroll parameter change. Keep publication:BOE-A-2026-24120 pending for the separate 2027 employee rules. See docs/source-reviews/2026-12-01.md.",
       "acceptFingerprint": true
+    },
+    {
+      "reviewId": "2026-12-08:unavailable:fiscal:gipuzkoa",
+      "id": "unavailable:fiscal:gipuzkoa",
+      "signature": "https://www.gipuzkoa.eus/documents/2456431/80760262/NF+3-2014+%282025-3%29.pdf/8ab5c95c-3f89-8fdf-5cb8-01950e3983cc",
+      "evidence": "The only workflow retry (run 47916770335 attempt 2, 8 December 2026) recovered the original official PDF: application/pdf, 2290042 bytes, SHA-256 fa3824b4f0d7cc2a70ce48f45fd718475cf212fb83e89fc277698da824af7704, identical to the stored baseline. The prior timeout was transient and the case is now inactive. Review availability only; no fingerprint acceptance or fiscal verification date change. See docs/source-reviews/2026-12-08.md."
+    },
+    {
+      "reviewId": "2026-12-08:publication:BOE-A-2026-25580",
+      "id": "publication:BOE-A-2026-25580",
+      "signature": "874180b57593a9a77fabc32d0ae025c3f274006d9fe89b7e03516f7ec7cabf37",
+      "evidence": "Read original Castilla-La Mancha Law 7/2026, arts.1-5 and additional/final provisions, on 8 December 2026. Housing protection, public housing, land use and urban-planning procedures do not amend supported employee IRPF scales, withholding, minima or contributions. BOE publication is 5 December; original DOCM publication is 29 October, with commencement twenty days later under the final provision. No calculator change or housing expansion. See docs/source-reviews/2026-12-08.md."
     }
   ]
 }
