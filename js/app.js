@@ -600,7 +600,9 @@ function update() {
   $('#chart-title').closest('section').hidden =
     unsupported ||
     state.current.incomeTax.annualScaleMaxBase > 0 ||
-    !state.simulations.some((scenario) => !unsupportedFiscalScenario(state.input, scenario)) ||
+    !state.simulations.some(
+      (scenario) => !unsupportedFiscalScenario(state.input, scenario) && !scenario.incomeTax.annualScaleMaxBase,
+    ) ||
     (foral &&
       [
         'foralRentalGross',
