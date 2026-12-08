@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-08T13:35:33.524Z",
+  "checkedAt": "2026-12-08T14:27:13.493Z",
   "alerts": [
     {
       "kind": "unavailable",
@@ -616,7 +616,7 @@
       "scope": "sources",
       "id": "unavailable:fiscal:bizkaia",
       "firstSeen": "2026-10-19T14:49:55.539Z",
-      "occurrences": 8,
+      "occurrences": 9,
       "status": "pending",
       "history": [
         {
@@ -644,7 +644,7 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-12-08T13:35:31.595Z"
+      "lastSeen": "2026-12-08T14:27:11.331Z"
     },
     {
       "kind": "changed",
@@ -1028,7 +1028,7 @@
       "scope": "sources",
       "id": "unavailable:fiscal:regionalmeasures2026",
       "firstSeen": "2026-11-09T17:42:17.721Z",
-      "occurrences": 10,
+      "occurrences": 11,
       "status": "pending",
       "history": [
         {
@@ -1041,7 +1041,7 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-12-08T13:35:31.595Z"
+      "lastSeen": "2026-12-08T14:27:11.331Z"
     },
     {
       "kind": "publication",
@@ -1671,7 +1671,7 @@
       "scope": "boe-discovery",
       "id": "publication:BOE-A-2026-24609",
       "firstSeen": "2026-11-30T20:25:25.105Z",
-      "occurrences": 5,
+      "occurrences": 6,
       "status": "reviewed",
       "history": [
         {
@@ -1699,7 +1699,7 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-12-08T13:35:33.524Z"
+      "lastSeen": "2026-12-08T14:27:13.493Z"
     },
     {
       "kind": "publication",
@@ -1723,7 +1723,7 @@
       "scope": "boe-discovery",
       "id": "publication:BOE-A-2026-25021",
       "firstSeen": "2026-11-30T20:25:25.105Z",
-      "occurrences": 5,
+      "occurrences": 6,
       "status": "reviewed",
       "history": [
         {
@@ -1752,7 +1752,7 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-12-08T13:35:33.524Z"
+      "lastSeen": "2026-12-08T14:27:13.493Z"
     },
     {
       "kind": "unavailable",
@@ -1812,7 +1812,7 @@
       "scope": "boe-discovery",
       "id": "publication:BOE-A-2026-25580",
       "firstSeen": "2026-12-07T20:55:59.936Z",
-      "occurrences": 3,
+      "occurrences": 4,
       "status": "reviewed",
       "history": [
         {
@@ -1840,7 +1840,91 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-12-08T13:35:33.524Z"
+      "lastSeen": "2026-12-08T14:27:13.493Z"
+    },
+    {
+      "kind": "unavailable",
+      "target": "psoe2023",
+      "url": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+      "groups": [],
+      "signature": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+      "evidence": {
+        "error": "Expected PDF; server returned another document",
+        "url": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf"
+      },
+      "scope": "sources",
+      "id": "unavailable:psoe2023",
+      "firstSeen": "2026-12-08T14:27:11.331Z",
+      "occurrences": 1,
+      "status": "pending",
+      "history": [
+        {
+          "at": "2026-12-08T14:27:11.331Z",
+          "action": "detected",
+          "evidence": {
+            "error": "Expected PDF; server returned another document",
+            "url": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf"
+          }
+        }
+      ],
+      "active": true,
+      "lastSeen": "2026-12-08T14:27:11.331Z"
+    },
+    {
+      "kind": "unavailable",
+      "target": "podemos2026",
+      "url": "https://podemos.info/wp-content/uploads/2026/11/29N-programa-Podemos.-Paz-casa-y-trabajo.pdf#page=21",
+      "groups": [],
+      "signature": "https://podemos.info/wp-content/uploads/2026/11/29N-programa-Podemos.-Paz-casa-y-trabajo.pdf#page=21",
+      "evidence": {
+        "error": "HTTP 403",
+        "url": "https://podemos.info/wp-content/uploads/2026/11/29N-programa-Podemos.-Paz-casa-y-trabajo.pdf#page=21"
+      },
+      "scope": "sources",
+      "id": "unavailable:podemos2026",
+      "firstSeen": "2026-12-08T14:27:11.331Z",
+      "occurrences": 1,
+      "status": "pending",
+      "history": [
+        {
+          "at": "2026-12-08T14:27:11.331Z",
+          "action": "detected",
+          "evidence": {
+            "error": "HTTP 403",
+            "url": "https://podemos.info/wp-content/uploads/2026/11/29N-programa-Podemos.-Paz-casa-y-trabajo.pdf#page=21"
+          }
+        }
+      ],
+      "active": true,
+      "lastSeen": "2026-12-08T14:27:11.331Z"
+    },
+    {
+      "kind": "unavailable",
+      "target": "psoe2026",
+      "url": "https://www.psoe.es/media-content/2026/11/PROGRAMAPSOE29N26.pdf#page=37",
+      "groups": [],
+      "signature": "https://www.psoe.es/media-content/2026/11/PROGRAMAPSOE29N26.pdf#page=37",
+      "evidence": {
+        "error": "Expected PDF; server returned another document",
+        "url": "https://www.psoe.es/media-content/2026/11/PROGRAMAPSOE29N26.pdf#page=37"
+      },
+      "scope": "sources",
+      "id": "unavailable:psoe2026",
+      "firstSeen": "2026-12-08T14:27:11.331Z",
+      "occurrences": 1,
+      "status": "pending",
+      "history": [
+        {
+          "at": "2026-12-08T14:27:11.331Z",
+          "action": "detected",
+          "evidence": {
+            "error": "Expected PDF; server returned another document",
+            "url": "https://www.psoe.es/media-content/2026/11/PROGRAMAPSOE29N26.pdf#page=37"
+          }
+        }
+      ],
+      "active": true,
+      "lastSeen": "2026-12-08T14:27:11.331Z"
     }
   ]
 }

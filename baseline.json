@@ -76,5 +76,17 @@
     "url": "https://www.lexnavarra.navarra.es/detalle.asp?r=29657",
     "sha256": "aa0d6ef1df713b98a81237fc4e1da38cbbc836ba10b629db7a5b2ff79d49fd44",
     "fingerprintMethod": "sha256:lexnavarra-response-date-v1"
+  },
+  "pp2026": {
+    "url": "https://www.pp.es/storage/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=47",
+    "sha256": "ae0c35d7ef3faf540acaa79d47abbe3ae2bf56a3a755c4e78a8f5bf3ea49789c"
+  },
+  "vox2026": {
+    "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=9",
+    "sha256": "065abf6720be2f7b19b8e911920c2ee2ce5c2059d0ae8bf09770bc790ed11b65"
+  },
+  "frenteamplio2026": {
+    "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf",
+    "sha256": "f0534f92cd10f13846268fb73769bee78418c6a67590aac7de3b279b83e6aa61"
   }
 }
