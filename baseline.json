@@ -88,5 +88,9 @@
   "frenteamplio2026": {
     "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf",
     "sha256": "f0534f92cd10f13846268fb73769bee78418c6a67590aac7de3b279b83e6aa61"
+  },
+  "psoe2026": {
+    "url": "https://www.psoe.es/media-content/2026/11/PROGRAMAPSOE29N26.pdf#page=37",
+    "sha256": "e9c8341339538b550641b6ddb1c3fdfeef7fda6a8a1a4be9e8d6a44cbc229bf5"
   }
 }

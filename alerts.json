@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-08T14:27:13.493Z",
+  "checkedAt": "2026-12-15T03:54:26.649Z",
   "alerts": [
     {
       "kind": "unavailable",
@@ -487,19 +487,19 @@
       "target": "pp2024",
       "url": "https://www.pp.es/actualidad/articulos/pp-proponebonificaciones-fiscales-jovenes-primeros-cuatro-anos-su-vida-laboral/",
       "groups": [],
-      "signature": "[\"https://www.pp.es/actualidad/articulos/pp-proponebonificaciones-fiscales-jovenes-primeros-cuatro-anos-su-vida-laboral/\",\"bdbb2c569ff8ff376dc336db3f2528f41a45df8c07fd01faf5cbfb8882fed73c\",\"sha256:cf-email-v1\"]",
+      "signature": "[\"https://www.pp.es/actualidad/articulos/pp-proponebonificaciones-fiscales-jovenes-primeros-cuatro-anos-su-vida-laboral/\",\"7ebbdb250bb738399d52892262e5b5e5c3c48a11f1c9d3301051a5d577f7bc73\",\"sha256:cf-email-v1\"]",
       "evidence": {
-        "sha256": "bdbb2c569ff8ff376dc336db3f2528f41a45df8c07fd01faf5cbfb8882fed73c",
-        "previousSha256": "70e0d5b5a405296184f1c650396a4e6d3903093edb6d59fc4ef6d90c65636a61",
+        "sha256": "7ebbdb250bb738399d52892262e5b5e5c3c48a11f1c9d3301051a5d577f7bc73",
+        "previousSha256": "bdbb2c569ff8ff376dc336db3f2528f41a45df8c07fd01faf5cbfb8882fed73c",
         "url": "https://www.pp.es/actualidad/articulos/pp-proponebonificaciones-fiscales-jovenes-primeros-cuatro-anos-su-vida-laboral/",
         "fingerprintMethod": "sha256:cf-email-v1",
-        "rawSha256": "53ae359080acf5eae7c70ccaa1d28fc7e8319e7c5231f4e5df33671838dd6753"
+        "rawSha256": "7c659d0289780b1beacef2c17af45deaa735c1e2576fba78e2a8d8ba63c4378a"
       },
       "scope": "sources",
       "id": "changed:pp2024",
       "firstSeen": "2026-10-19T14:49:55.539Z",
-      "occurrences": 10,
-      "status": "reviewed",
+      "occurrences": 11,
+      "status": "pending",
       "history": [
         {
           "at": "2026-10-19T14:49:55.539Z",
@@ -596,10 +596,21 @@
           "actor": "molinero95",
           "evidence": "Fresh original HTML on 1 December: normalized sha256:cf-email-v1 matches this exact signature. Read the 28 May 2024 announcement; still historical/unmodelled, with no complete executable mechanism. Not a 2026 electoral programme or enacted rule. See docs/source-reviews/2026-12-01.md.",
           "reviewId": "2026-12-01:changed:pp2024"
+        },
+        {
+          "at": "2026-12-15T03:54:23.386Z",
+          "action": "reopened",
+          "evidence": {
+            "sha256": "7ebbdb250bb738399d52892262e5b5e5c3c48a11f1c9d3301051a5d577f7bc73",
+            "previousSha256": "bdbb2c569ff8ff376dc336db3f2528f41a45df8c07fd01faf5cbfb8882fed73c",
+            "url": "https://www.pp.es/actualidad/articulos/pp-proponebonificaciones-fiscales-jovenes-primeros-cuatro-anos-su-vida-laboral/",
+            "fingerprintMethod": "sha256:cf-email-v1",
+            "rawSha256": "7c659d0289780b1beacef2c17af45deaa735c1e2576fba78e2a8d8ba63c4378a"
+          }
         }
       ],
-      "active": false,
-      "lastSeen": "2026-12-05T15:36:28.145Z"
+      "active": true,
+      "lastSeen": "2026-12-15T03:54:23.386Z"
     },
     {
       "kind": "unavailable",
@@ -616,7 +627,7 @@
       "scope": "sources",
       "id": "unavailable:fiscal:bizkaia",
       "firstSeen": "2026-10-19T14:49:55.539Z",
-      "occurrences": 9,
+      "occurrences": 10,
       "status": "pending",
       "history": [
         {
@@ -644,7 +655,7 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-12-08T14:27:11.331Z"
+      "lastSeen": "2026-12-15T03:54:23.386Z"
     },
     {
       "kind": "changed",
@@ -1040,7 +1051,7 @@
           }
         }
       ],
-      "active": true,
+      "active": false,
       "lastSeen": "2026-12-08T14:27:11.331Z"
     },
     {
@@ -1698,7 +1709,7 @@
           "reviewId": "2026-12-01:publication:BOE-A-2026-24609"
         }
       ],
-      "active": true,
+      "active": false,
       "lastSeen": "2026-12-08T14:27:13.493Z"
     },
     {
@@ -1751,7 +1762,7 @@
           "reviewId": "2026-12-01:publication:BOE-A-2026-25021"
         }
       ],
-      "active": true,
+      "active": false,
       "lastSeen": "2026-12-08T14:27:13.493Z"
     },
     {
@@ -1812,7 +1823,7 @@
       "scope": "boe-discovery",
       "id": "publication:BOE-A-2026-25580",
       "firstSeen": "2026-12-07T20:55:59.936Z",
-      "occurrences": 4,
+      "occurrences": 5,
       "status": "reviewed",
       "history": [
         {
@@ -1840,7 +1851,7 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-12-08T14:27:13.493Z"
+      "lastSeen": "2026-12-15T03:54:26.649Z"
     },
     {
       "kind": "unavailable",
@@ -1867,7 +1878,7 @@
           }
         }
       ],
-      "active": true,
+      "active": false,
       "lastSeen": "2026-12-08T14:27:11.331Z"
     },
     {
@@ -1883,7 +1894,7 @@
       "scope": "sources",
       "id": "unavailable:podemos2026",
       "firstSeen": "2026-12-08T14:27:11.331Z",
-      "occurrences": 1,
+      "occurrences": 2,
       "status": "pending",
       "history": [
         {
@@ -1896,7 +1907,7 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-12-08T14:27:11.331Z"
+      "lastSeen": "2026-12-15T03:54:23.386Z"
     },
     {
       "kind": "unavailable",
@@ -1923,8 +1934,85 @@
           }
         }
       ],
-      "active": true,
+      "active": false,
       "lastSeen": "2026-12-08T14:27:11.331Z"
+    },
+    {
+      "kind": "changed",
+      "target": "fiscal:regionalmeasures2026",
+      "url": "https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-i-tributacion-autonomica-2026.pdf",
+      "groups": [
+        "regional.andalusia",
+        "regional.aragon",
+        "regional.asturias",
+        "regional.balearic",
+        "regional.canary",
+        "regional.cantabria",
+        "regional.castillaLaMancha",
+        "regional.castillaLeon",
+        "regional.catalonia",
+        "regional.galicia",
+        "regional.madrid",
+        "regional.murcia",
+        "regional.rioja",
+        "regionalAllowances"
+      ],
+      "signature": "[\"https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-i-tributacion-autonomica-2026.pdf\",\"9cbb7612bd16a94bcfd307982e6265991e437d9b473b6089b62220ad1c41d132\"]",
+      "evidence": {
+        "sha256": "9cbb7612bd16a94bcfd307982e6265991e437d9b473b6089b62220ad1c41d132",
+        "previousSha256": "493670ec50c55e0bc3053d643240cda4a18a951dce3f3adddaba2ea9fd37aad5",
+        "url": "https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-i-tributacion-autonomica-2026.pdf"
+      },
+      "scope": "sources",
+      "id": "changed:fiscal:regionalmeasures2026",
+      "firstSeen": "2026-12-15T03:54:23.386Z",
+      "occurrences": 1,
+      "status": "pending",
+      "history": [
+        {
+          "at": "2026-12-15T03:54:23.386Z",
+          "action": "detected",
+          "evidence": {
+            "sha256": "9cbb7612bd16a94bcfd307982e6265991e437d9b473b6089b62220ad1c41d132",
+            "previousSha256": "493670ec50c55e0bc3053d643240cda4a18a951dce3f3adddaba2ea9fd37aad5",
+            "url": "https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-i-tributacion-autonomica-2026.pdf"
+          }
+        }
+      ],
+      "active": true,
+      "lastSeen": "2026-12-15T03:54:23.386Z"
+    },
+    {
+      "kind": "changed",
+      "target": "fiscal:gipuzkoa",
+      "url": "https://www.gipuzkoa.eus/documents/2456431/80760262/NF+3-2014+%282025-3%29.pdf/8ab5c95c-3f89-8fdf-5cb8-01950e3983cc",
+      "groups": [
+        "foral.gipuzkoa"
+      ],
+      "signature": "[\"https://www.gipuzkoa.eus/documents/2456431/80760262/NF+3-2014+%282025-3%29.pdf/8ab5c95c-3f89-8fdf-5cb8-01950e3983cc\",\"68dc2a6cefd5dcfc9d50e6b153d26d713a1d70d43f5f3adce3b47592584e5603\"]",
+      "evidence": {
+        "sha256": "68dc2a6cefd5dcfc9d50e6b153d26d713a1d70d43f5f3adce3b47592584e5603",
+        "previousSha256": "fa3824b4f0d7cc2a70ce48f45fd718475cf212fb83e89fc277698da824af7704",
+        "url": "https://www.gipuzkoa.eus/documents/2456431/80760262/NF+3-2014+%282025-3%29.pdf/8ab5c95c-3f89-8fdf-5cb8-01950e3983cc"
+      },
+      "scope": "sources",
+      "id": "changed:fiscal:gipuzkoa",
+      "firstSeen": "2026-12-15T03:54:23.386Z",
+      "occurrences": 1,
+      "status": "pending",
+      "history": [
+        {
+          "at": "2026-12-15T03:54:23.386Z",
+          "action": "detected",
+          "evidence": {
+            "sha256": "68dc2a6cefd5dcfc9d50e6b153d26d713a1d70d43f5f3adce3b47592584e5603",
+            "previousSha256": "fa3824b4f0d7cc2a70ce48f45fd718475cf212fb83e89fc277698da824af7704",
+            "url": "https://www.gipuzkoa.eus/documents/2456431/80760262/NF+3-2014+%282025-3%29.pdf/8ab5c95c-3f89-8fdf-5cb8-01950e3983cc"
+          }
+        }
+      ],
+      "active": true,
+      "lastSeen": "2026-12-15T03:54:23.386Z"
     }
   ]
 }
