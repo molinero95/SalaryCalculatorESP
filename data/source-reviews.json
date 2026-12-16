@@ -328,6 +328,13 @@
       "signature": "[\"https://www.gipuzkoa.eus/documents/2456431/80760262/NF+3-2014+%282025-3%29.pdf/8ab5c95c-3f89-8fdf-5cb8-01950e3983cc\",\"68dc2a6cefd5dcfc9d50e6b153d26d713a1d70d43f5f3adce3b47592584e5603\"]",
       "evidence": "Fresh original consolidated PDF matches SHA-256 68dc2a6cefd5dcfc9d50e6b153d26d713a1d70d43f5f3adce3b47592584e5603 (2270051 bytes). Read consolidated art.97 and the complete primary BOG 235, 10 December 2026, NF 5/2026 art.unico/final provision (c2608028.htm). It changes family-unit formation for joint assessment, effective from 1 January 2026, with a separate 2025 transitional application. Joint assessment is outside this individual employee model; family payroll situation is not that election. No supported parameter change follows from this amendment. Accept these exact reviewed bytes without claiming a diff against unretained old bytes or a complete fiscal certification. See docs/source-reviews/2026-12-15.md.",
       "acceptFingerprint": true
+    },
+    {
+      "reviewId": "2026-12-16:changed:fiscal:regionalmeasures2026",
+      "id": "changed:fiscal:regionalmeasures2026",
+      "signature": "[\"https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-i-tributacion-autonomica-2026.pdf\",\"9cbb7612bd16a94bcfd307982e6265991e437d9b473b6089b62220ad1c41d132\"]",
+      "evidence": "Fresh original Hacienda PDF on 16 December 2026 matches 2028437 bytes and SHA-256 9cbb7612bd16a94bcfd307982e6265991e437d9b473b6089b62220ad1c41d132. Reviewed 2026 IRPF sections 1.1-1.3 and annex I/I bis/I ter. Quantitative cross-check: 85 published AEAT 2025 rows for the 13 unchanged scales, 20 rows from BOE-A-2026-19331 art.18 and BOE-A-2026-17839 DF2.1, and 180 source-derived minimum profiles across all 15 common-regime communities match existing fixtures/engine. Hacienda annex A.1 lists Canary final threshold 121200, but current primary DLeg 1/2009 art.18 bis and AEAT both confirm existing 123745; retain the legally supported value and document the discrepancy. Regional deductions, relative disability and Valencia 2027 remain outside this 2026 review; no fiscal parameter/year/verifiedAt changes. Accept only this exact reviewed document, without claiming unseen old-byte differences or full fiscal certification. See docs/source-reviews/2026-12-16.md.",
+      "acceptFingerprint": true
     }
   ]
 }
