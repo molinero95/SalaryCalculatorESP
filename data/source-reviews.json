@@ -296,6 +296,45 @@
       "id": "publication:BOE-A-2026-25580",
       "signature": "874180b57593a9a77fabc32d0ae025c3f274006d9fe89b7e03516f7ec7cabf37",
       "evidence": "Read original Castilla-La Mancha Law 7/2026, arts.1-5 and additional/final provisions, on 8 December 2026. Housing protection, public housing, land use and urban-planning procedures do not amend supported employee IRPF scales, withholding, minima or contributions. BOE publication is 5 December; original DOCM publication is 29 October, with commencement twenty days later under the final provision. No calculator change or housing expansion. See docs/source-reviews/2026-12-08.md."
+    },
+    {
+      "reviewId": "2026-12-15:changed:pp2024",
+      "id": "changed:pp2024",
+      "signature": "[\"https://www.pp.es/actualidad/articulos/pp-proponebonificaciones-fiscales-jovenes-primeros-cuatro-anos-su-vida-laboral/\",\"7ebbdb250bb738399d52892262e5b5e5c3c48a11f1c9d3301051a5d577f7bc73\",\"sha256:cf-email-v1\"]",
+      "evidence": "Fresh original HTML on 15 December 2026 normalizes with unchanged sha256:cf-email-v1 to 7ebbdb250bb738399d52892262e5b5e5c3c48a11f1c9d3301051a5d577f7bc73 (raw a0a4907ac3e736236dbcb23e880eaf7c18c7686dd33a4d6f795c492ae091f58f; 92916 bytes). Read the dated 28 May 2024 announcement: historical youth first-employment relief, still unmodelled and incomplete. No new electoral programme or enacted rule is inferred. Accept only these normalized bytes, without asserting the cause of unseen historical changes. See docs/source-reviews/2026-12-15.md.",
+      "acceptFingerprint": true
+    },
+    {
+      "reviewId": "2026-12-15:unavailable:psoe2023",
+      "id": "unavailable:psoe2023",
+      "signature": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+      "evidence": "Actions run 49458643189 attempt 1 recovered the original PDF on 15 December 2026: application/pdf, 6619452 bytes, SHA-256 02d4972a848250fec9b8b2cffc5aaa78733acb0ac010e79ce1787161f91a42f2, identical to the retained baseline. Review recovered availability only; preserve historical content/provenance and verification dates. See docs/source-reviews/2026-12-15.md."
+    },
+    {
+      "reviewId": "2026-12-15:unavailable:psoe2026",
+      "id": "unavailable:psoe2026",
+      "signature": "https://www.psoe.es/media-content/2026/11/PROGRAMAPSOE29N26.pdf#page=37",
+      "evidence": "Actions run 49458643189 attempt 1 recovered the original PDF: application/pdf, 11983706 bytes, SHA-256 e9c8341339538b550641b6ddb1c3fdfeef7fda6a8a1a4be9e8d6a44cbc229bf5. Normal first-success baseline establishment is distinct from fiscal/content approval. Review recovered availability only; retain the informational scope and existing PR #43 review. A local 15 December HTML response does not invalidate the dated Actions recovery and must not replace this PDF baseline; any later outage must reopen. See docs/source-reviews/2026-12-15.md."
+    },
+    {
+      "reviewId": "2026-12-15:unavailable:fiscal:regionalmeasures2026",
+      "id": "unavailable:fiscal:regionalmeasures2026",
+      "signature": "https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-i-tributacion-autonomica-2026.pdf",
+      "evidence": "Actions run 49458643189 attempt 1 recovered the original Hacienda PDF: application/pdf, 2028437 bytes, SHA-256 9cbb7612bd16a94bcfd307982e6265991e437d9b473b6089b62220ad1c41d132; fresh direct download matches. Close recovered availability only. The separate changed:fiscal:regionalmeasures2026 case remains pending for quantitative review, and the old 493670ec50c55e0bc3053d643240cda4a18a951dce3f3adddaba2ea9fd37aad5 baseline remains protected. See docs/source-reviews/2026-12-15.md."
+    },
+    {
+      "reviewId": "2026-12-15:changed:fiscal:gipuzkoa",
+      "id": "changed:fiscal:gipuzkoa",
+      "signature": "[\"https://www.gipuzkoa.eus/documents/2456431/80760262/NF+3-2014+%282025-3%29.pdf/8ab5c95c-3f89-8fdf-5cb8-01950e3983cc\",\"68dc2a6cefd5dcfc9d50e6b153d26d713a1d70d43f5f3adce3b47592584e5603\"]",
+      "evidence": "Fresh original consolidated PDF matches SHA-256 68dc2a6cefd5dcfc9d50e6b153d26d713a1d70d43f5f3adce3b47592584e5603 (2270051 bytes). Read consolidated art.97 and the complete primary BOG 235, 10 December 2026, NF 5/2026 art.unico/final provision (c2608028.htm). It changes family-unit formation for joint assessment, effective from 1 January 2026, with a separate 2025 transitional application. Joint assessment is outside this individual employee model; family payroll situation is not that election. No supported parameter change follows from this amendment. Accept these exact reviewed bytes without claiming a diff against unretained old bytes or a complete fiscal certification. See docs/source-reviews/2026-12-15.md.",
+      "acceptFingerprint": true
+    },
+    {
+      "reviewId": "2026-12-16:changed:fiscal:regionalmeasures2026",
+      "id": "changed:fiscal:regionalmeasures2026",
+      "signature": "[\"https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-i-tributacion-autonomica-2026.pdf\",\"9cbb7612bd16a94bcfd307982e6265991e437d9b473b6089b62220ad1c41d132\"]",
+      "evidence": "Fresh original Hacienda PDF on 16 December 2026 matches 2028437 bytes and SHA-256 9cbb7612bd16a94bcfd307982e6265991e437d9b473b6089b62220ad1c41d132. Reviewed 2026 IRPF sections 1.1-1.3 and annex I/I bis/I ter. Quantitative cross-check: 85 published AEAT 2025 rows for the 13 unchanged scales, 20 rows from BOE-A-2026-19331 art.18 and BOE-A-2026-17839 DF2.1, and 180 source-derived minimum profiles across all 15 common-regime communities match existing fixtures/engine. Hacienda annex A.1 lists Canary final threshold 121200, but current primary DLeg 1/2009 art.18 bis and AEAT both confirm existing 123745; retain the legally supported value and document the discrepancy. Regional deductions, relative disability and Valencia 2027 remain outside this 2026 review; no fiscal parameter/year/verifiedAt changes. Accept only this exact reviewed document, without claiming unseen old-byte differences or full fiscal certification. See docs/source-reviews/2026-12-16.md.",
+      "acceptFingerprint": true
     }
   ]
 }
