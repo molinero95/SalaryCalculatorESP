@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-15T03:54:26.649Z",
+  "checkedAt": "2026-12-21T16:59:54.748Z",
   "alerts": [
     {
       "kind": "unavailable",
@@ -493,12 +493,12 @@
         "previousSha256": "bdbb2c569ff8ff376dc336db3f2528f41a45df8c07fd01faf5cbfb8882fed73c",
         "url": "https://www.pp.es/actualidad/articulos/pp-proponebonificaciones-fiscales-jovenes-primeros-cuatro-anos-su-vida-laboral/",
         "fingerprintMethod": "sha256:cf-email-v1",
-        "rawSha256": "7c659d0289780b1beacef2c17af45deaa735c1e2576fba78e2a8d8ba63c4378a"
+        "rawSha256": "e0707b747a0fa0d7771e119ac381795a8ba96dab0ff01f6300d51df26440c179"
       },
       "scope": "sources",
       "id": "changed:pp2024",
       "firstSeen": "2026-10-19T14:49:55.539Z",
-      "occurrences": 11,
+      "occurrences": 12,
       "status": "pending",
       "history": [
         {
@@ -610,7 +610,7 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-12-15T03:54:23.386Z"
+      "lastSeen": "2026-12-21T16:59:52.763Z"
     },
     {
       "kind": "unavailable",
@@ -627,7 +627,7 @@
       "scope": "sources",
       "id": "unavailable:fiscal:bizkaia",
       "firstSeen": "2026-10-19T14:49:55.539Z",
-      "occurrences": 10,
+      "occurrences": 11,
       "status": "pending",
       "history": [
         {
@@ -655,7 +655,7 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-12-15T03:54:23.386Z"
+      "lastSeen": "2026-12-21T16:59:52.763Z"
     },
     {
       "kind": "changed",
@@ -1850,7 +1850,7 @@
           "reviewId": "2026-12-08:publication:BOE-A-2026-25580"
         }
       ],
-      "active": true,
+      "active": false,
       "lastSeen": "2026-12-15T03:54:26.649Z"
     },
     {
@@ -1894,7 +1894,7 @@
       "scope": "sources",
       "id": "unavailable:podemos2026",
       "firstSeen": "2026-12-08T14:27:11.331Z",
-      "occurrences": 2,
+      "occurrences": 3,
       "status": "pending",
       "history": [
         {
@@ -1907,7 +1907,7 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-12-15T03:54:23.386Z"
+      "lastSeen": "2026-12-21T16:59:52.763Z"
     },
     {
       "kind": "unavailable",
@@ -1966,7 +1966,7 @@
       "scope": "sources",
       "id": "changed:fiscal:regionalmeasures2026",
       "firstSeen": "2026-12-15T03:54:23.386Z",
-      "occurrences": 1,
+      "occurrences": 2,
       "status": "pending",
       "history": [
         {
@@ -1980,7 +1980,7 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-12-15T03:54:23.386Z"
+      "lastSeen": "2026-12-21T16:59:52.763Z"
     },
     {
       "kind": "changed",
@@ -1998,7 +1998,7 @@
       "scope": "sources",
       "id": "changed:fiscal:gipuzkoa",
       "firstSeen": "2026-12-15T03:54:23.386Z",
-      "occurrences": 1,
+      "occurrences": 2,
       "status": "pending",
       "history": [
         {
@@ -2012,7 +2012,51 @@
         }
       ],
       "active": true,
-      "lastSeen": "2026-12-15T03:54:23.386Z"
+      "lastSeen": "2026-12-21T16:59:52.763Z"
+    },
+    {
+      "kind": "publication",
+      "target": "BOE-A-2026-26374",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26374",
+      "groups": [],
+      "signature": "c4d1199adb6cf78326086c19e61722d11cbd06690cfd4c88c542e3f632e9ca84",
+      "evidence": {
+        "id": "BOE-A-2026-26374",
+        "title": "Renovación del Acuerdo Administrativo entre la Secretaría de Estado de Vivienda y Agenda Urbana y el Programa de las Naciones Unidas para los asentamientos humanos, hecho en Nairobi y Madrid el 14 y 19 de octubre de 2026.",
+        "publishedAt": "2026-12-16",
+        "publisher": "Agencia Estatal Boletín Oficial del Estado",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26374",
+        "reasons": [
+          "housing-review"
+        ],
+        "groups": [],
+        "signature": "c4d1199adb6cf78326086c19e61722d11cbd06690cfd4c88c542e3f632e9ca84"
+      },
+      "scope": "boe-discovery",
+      "id": "publication:BOE-A-2026-26374",
+      "firstSeen": "2026-12-21T16:59:54.748Z",
+      "occurrences": 1,
+      "status": "pending",
+      "history": [
+        {
+          "at": "2026-12-21T16:59:54.748Z",
+          "action": "detected",
+          "evidence": {
+            "id": "BOE-A-2026-26374",
+            "title": "Renovación del Acuerdo Administrativo entre la Secretaría de Estado de Vivienda y Agenda Urbana y el Programa de las Naciones Unidas para los asentamientos humanos, hecho en Nairobi y Madrid el 14 y 19 de octubre de 2026.",
+            "publishedAt": "2026-12-16",
+            "publisher": "Agencia Estatal Boletín Oficial del Estado",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26374",
+            "reasons": [
+              "housing-review"
+            ],
+            "groups": [],
+            "signature": "c4d1199adb6cf78326086c19e61722d11cbd06690cfd4c88c542e3f632e9ca84"
+          }
+        }
+      ],
+      "active": true,
+      "lastSeen": "2026-12-21T16:59:54.748Z"
     }
   ]
 }
