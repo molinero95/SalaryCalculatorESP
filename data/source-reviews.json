@@ -341,6 +341,12 @@
       "id": "publication:BOE-A-2026-26374",
       "signature": "c4d1199adb6cf78326086c19e61722d11cbd06690cfd4c88c542e3f632e9ca84",
       "evidence": "Read BOE-A-2026-26374, published 16 December 2026 and effective from 19 October 2026. Clauses II and IV concern provision and use of office space for UN-Habitat in Madrid. The agreement changes no supported payroll, contributions or income-tax rules. See docs/source-reviews/2026-12-22.md."
+    },
+    {
+      "reviewId": "2026-12-24:unavailable:podemos2026",
+      "id": "unavailable:podemos2026",
+      "signature": "https://podemos.info/wp-content/uploads/2026/11/29N-programa-Podemos.-Paz-casa-y-trabajo.pdf#page=21",
+      "evidence": "Original PDF recovered in three direct downloads on 24 December 2026, including the monitor User-Agent and Accept headers: application/pdf, 1830035 bytes, SHA-256 086211fb272f0eeceddfa630796e58e5f4910e81efb0385a43b563a2e3f097fb. Visually reviewed printed/PDF page 21, measure 48, against the existing partial catalogue entry: state-scale scope and the unspecified (99000,100000) interval remain explicit. Measures 49-50 remain excluded. Review availability only; close only after a healthy monitor download, deferring if HTTP 403 recurs. The first successful baseline follows normal monitoring; no fingerprint acceptance, parameter, fiscal-year or verifiedAt change. See docs/source-reviews/2026-12-24.md."
     }
   ]
 }
