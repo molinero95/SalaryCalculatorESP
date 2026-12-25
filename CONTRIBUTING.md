@@ -32,6 +32,8 @@ Playwright starts its own Python server on port 4173 and runs desktop Chrome and
 
 The visual CI job uses the standard `macos-26-intel` runner after repeated capacity failures on hosted ARM runners. Keep the existing snapshot comparisons enabled when changing runners; inspect any rendering differences before considering a baseline update.
 
+Offline-upgrade tests retain traces of failed attempts and retries, including the original failure when a retry passes. Other browser tests keep the default first-retry tracing. Inspect the original trace before changing service-worker behaviour or test waits; a passing retry does not resolve an intermittent failure.
+
 `npm run test:coverage` reports executed lines, functions and branches. Coverage reveals unexecuted paths; it does not prove the legal model is complete. `npm run format` formats the entire repository; for focused changes prefer formatting the edited files.
 
 ## Fiscal/data updates

@@ -2,6 +2,9 @@ import { test, expect } from '@playwright/test';
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 
+// Preserve the original failure as well as retries when an upgrade is flaky.
+test.use({ trace: 'retain-on-failure-and-retries' });
+
 const root = new URL('../', import.meta.url);
 const cacheName = (version) => `salary-calculator-upgrade-${version}`;
 
