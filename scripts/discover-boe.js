@@ -47,6 +47,10 @@ export function matchFiscalTitle(title) {
     matches.push('broad-fiscal-review');
   if (/planes? de pensiones/.test(text)) matches.push('pensions');
   if (/vivienda/.test(text)) matches.push('housing-review');
+  // Omnibus measures can change contributions without naming them in the title.
+  // Use a fallback so existing candidates keep their reasons and signatures.
+  if (!matches.length && /\bmedidas urgentes en materia de seguridad social\b/.test(text))
+    matches.push('social-security-review');
   return matches;
 }
 

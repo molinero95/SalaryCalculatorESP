@@ -39,7 +39,8 @@ jobs:
             test-results/
 
   residence-visual:
-    runs-on: macos-latest
+    # Keep macOS 26 snapshots while avoiding the unavailable hosted ARM pool.
+    runs-on: macos-26-intel
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

@@ -54,6 +54,19 @@ test('title rules detect relevant and broad fiscal candidates without claiming a
     assert.deepEqual(matchFiscalTitle(title), []);
 });
 
+test('discovers the 2027 contribution law under its broader Social Security title', () => {
+  const title =
+    'Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.';
+  const data = payload(provision(title, 'BOE-A-2026-26373'));
+  data.data.sumario.metadatos.fecha_publicacion = '20261216';
+  const candidates = parseBoeSummary(data, '2026-12-16');
+  assert.equal(candidates.length, 1);
+  assert.equal(candidates[0].id, 'BOE-A-2026-26373');
+  assert.deepEqual(candidates[0].reasons, ['social-security-review']);
+  assert.deepEqual(matchFiscalTitle('Cotización y medidas urgentes en materia de Seguridad Social'), ['contributions']);
+  assert.deepEqual(matchFiscalTitle('Convenio en materia de Seguridad Social'), []);
+});
+
 test('parser handles array/singleton and direct/epigraph provisions across extraordinary editions', () => {
   const data = payload();
   const ordinary = data.data.sumario.diario;
