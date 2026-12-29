@@ -347,6 +347,19 @@
       "id": "unavailable:podemos2026",
       "signature": "https://podemos.info/wp-content/uploads/2026/11/29N-programa-Podemos.-Paz-casa-y-trabajo.pdf#page=21",
       "evidence": "Original PDF recovered in three direct downloads on 24 December 2026, including the monitor User-Agent and Accept headers: application/pdf, 1830035 bytes, SHA-256 086211fb272f0eeceddfa630796e58e5f4910e81efb0385a43b563a2e3f097fb. Visually reviewed printed/PDF page 21, measure 48, against the existing partial catalogue entry: state-scale scope and the unspecified (99000,100000) interval remain explicit. Measures 49-50 remain excluded. Review availability only; close only after a healthy monitor download, deferring if HTTP 403 recurs. The first successful baseline follows normal monitoring; no fingerprint acceptance, parameter, fiscal-year or verifiedAt change. See docs/source-reviews/2026-12-24.md."
+    },
+    {
+      "reviewId": "2026-12-29:changed:fiscal:valencia2026",
+      "id": "changed:fiscal:valencia2026",
+      "signature": "[\"https://www.boe.es/buscar/doc.php?id=BOE-A-2026-19331\",\"439d6ac87a63ddaa1fe407ad8c025352cb0a4f9acaa52d0cf2e3905fe74a9e93\"]",
+      "evidence": "Read fresh BOE-A-2026-19331 HTML on 29 December 2026: 844265 bytes, SHA-256 439d6ac87a63ddaa1fe407ad8c025352cb0a4f9acaa52d0cf2e3905fe74a9e93. All 11 independently extracted article 18 base/quota/rate rows match the existing 2026 fixtures and production scale. Read linked BOE-A-2026-26912: challenged provisions exclude article 18 and transitional provision 3. The supported 2026 scale is unaffected; 2027 remains a separate pending baseline. Accept only these exact reviewed bytes, without claiming unseen historical byte differences. See docs/source-reviews/2026-12-29.md.",
+      "acceptFingerprint": true
+    },
+    {
+      "reviewId": "2026-12-29:publication:BOE-A-2026-26912",
+      "id": "publication:BOE-A-2026-26912",
+      "signature": "da45140e1651fa1fdf5162e118000c8e25035d783322ff6485c99d60dc3079c6",
+      "evidence": "Read the complete BOE-A-2026-26912 notice, published 23 December 2026. It admits constitutional appeal 7784-2026 and suspends the challenged provisions except article 71, with different dates for parties and third parties. The listed provisions do not include the employee IRPF scale in article 18 or transitional provision 3 of Law 5/2026. No supported calculation change follows from this notice. This is not a judgment on the merits. See docs/source-reviews/2026-12-29.md."
     }
   ]
 }
